@@ -5,6 +5,13 @@
   "title": "少数派",
   "items": [
     {
+      "id": "sspai-https://sspai.com/post/119840",
+      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+      "meta": "少数派 · 2026/12/1",
+      "url": "https://sspai.com/post/119840",
+      "publishedAt": "2026-12-01T00:21:28.000Z"
+    },
+    {
       "id": "sspai-https://sspai.com/post/119811",
       "title": "派评 | 近期值得关注的 App",
       "meta": "少数派 · 2026/11/30",
@@ -66,15 +73,8 @@
       "meta": "少数派 · 2026/11/27",
       "url": "https://sspai.com/post/119658",
       "publishedAt": "2026-11-27T08:32:46.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/119601",
-      "title": "「黑五」值得买：不容错过的 App 和服务优惠",
-      "meta": "少数派 · 2026/11/27",
-      "url": "https://sspai.com/post/119601",
-      "publishedAt": "2026-11-27T03:48:17.000Z"
     }
   ],
-  "updatedAt": "2026-11-30T11:43:24.096Z",
+  "updatedAt": "2026-12-01T02:18:46.900Z",
   "provider": "OneBench 公共资讯快照"
 }
