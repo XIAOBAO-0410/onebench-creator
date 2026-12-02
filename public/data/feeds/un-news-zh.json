@@ -5,6 +5,20 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143290",
+      "title": "【专题报道】从美食节到世界非遗：联合国体味“舌尖上的中国”",
+      "meta": "联合国新闻 · 2026/12/1",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143290",
+      "publishedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143291",
+      "title": "粮农组织：全球近三分之一人口无力负担健康饮食",
+      "meta": "联合国新闻 · 2026/12/1",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143291",
+      "publishedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143289",
       "title": "联合国难民署2027年募捐呼吁获创纪录15.87亿美元承诺",
       "meta": "联合国新闻 · 2026/12/1",
@@ -199,22 +213,8 @@
       "meta": "联合国新闻 · 2026/11/24",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143260",
       "publishedAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143259",
-      "title": "纪念消除对妇女暴力行为国际日 联合国呼吁加强司法保护并追究施暴者责任",
-      "meta": "联合国新闻 · 2026/11/24",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143259",
-      "publishedAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143258",
-      "title": "安理会聚焦人工智能军事应用 古特雷斯和红十字国际委员会呼吁加强国际规范",
-      "meta": "联合国新闻 · 2026/11/24",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143258",
-      "publishedAt": "2026-11-24T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-01T22:43:17.087Z",
+  "updatedAt": "2026-12-02T21:38:40.681Z",
   "provider": "OneBench 公共资讯快照"
 }
