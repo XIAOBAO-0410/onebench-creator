@@ -5,6 +5,13 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad#2",
+      "title": "黃仁勳在美國聽證會上說了什麼？",
+      "meta": "BBC 中文 · 2026/12/4",
+      "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T11:27:05.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#0",
       "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
       "meta": "BBC 中文 · 2026/12/4",
@@ -159,13 +166,6 @@
       "publishedAt": "2026-11-26T00:29:38.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad#2",
-      "title": "上海市委書記陳吉寧被查 中共高層明日之星意外隕落",
-      "meta": "BBC 中文 · 2026/11/25",
-      "url": "https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T11:14:10.000Z"
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad#4",
       "title": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案",
       "meta": "BBC 中文 · 2026/11/25",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-11-12T01:45:18.000Z"
     }
   ],
-  "updatedAt": "2026-12-04T11:04:18.635Z",
+  "updatedAt": "2026-12-04T20:55:19.234Z",
   "provider": "OneBench 公共资讯快照"
 }
