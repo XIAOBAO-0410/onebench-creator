@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:55:19.234Z",
-  "expiresAt": "2026-12-05T02:55:19.234Z",
+  "generatedAt": "2026-12-05T03:39:45.359Z",
+  "expiresAt": "2026-12-05T09:39:45.359Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-05/10743129.shtml",
-      "title": "流感和普通感冒有什么区别？流感病毒全人群易感吗？",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
+      "title": "寒潮蓝色预警：江汉江淮江南等地部分地区降温可达14℃至18℃",
       "category": "综合",
-      "summary": "流感和普通感冒有什么区别？流感病毒全人群易感吗？",
+      "summary": "中国天气网讯 中央气象台12月5日10时发布寒潮蓝色预警：",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743129.shtml",
-      "publishedAt": "2026-12-04T16:12:30.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
+      "publishedAt": "2026-12-05T03:37:45.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +50,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
-      "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
+      "title": "中国新型CR450动车组完成设计定型",
       "category": "综合",
-      "summary": "11月30日，由中宣部文明创建局、中央网信办网络传播局、广电总局宣传司、文化和旅游部资源开发司、中国文联国内联络部、中国作协创作联络部、中国国家铁路集团有限公司党组宣传部联合举办的“我的铁路风景”主题宣传“家国季”活动圆满结束。活动自9月24日启动，共征集原创作品32万余个，遴选展示2.2万余个，取得了良好的传播效果。",
+      "summary": "中新社北京12月5日电 (记者 刘文文)记者5日从中国国家铁路集团有限公司(国铁集团)获悉，近日，由国铁集团承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型，标志着“CR450科技创新工程”取得决定性进展，中国在世界上率先构建起时速400公里高速列车技术体系。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
-      "publishedAt": "2026-12-04T16:08:16.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
+      "publishedAt": "2026-12-05T03:36:31.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +68,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743127.shtml",
-      "title": "蓝天之约｜震撼出场！八一飞行表演队全流程演练 看点十足",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743211.shtml",
+      "title": "AI漫剧出圈 中国年轻人跨界新赛道“造梦”",
       "category": "综合",
-      "summary": "第十六届中国国际航空航天博览会将于12月7日至13日在广东珠海举办。12月4日上午，空军八一飞行表演队开展全流程演练，展示编排方案与飞行动作，为珠海航展开幕提前做好准备。“旱地拔葱”、双机对头交叉......精彩动作频频上演，蓝天之下，展现国家仪仗！更多惊喜，关注央视新闻特别节目《蓝天之约》。(总台记者 伊圣楠 刘强 霍锡鹏 康晓宇 王泽亮 商明清 王天语 ",
+      "summary": "中新社长春12月5日电 题：AI漫剧出圈 中国年轻人跨界新赛道“造梦”",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743127.shtml",
-      "publishedAt": "2026-12-04T16:01:50.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743211.shtml",
+      "publishedAt": "2026-12-05T03:34:25.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +86,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743126.shtml",
-      "title": "川菜的全球远航记丨行走的发布会·川字号篇⑥",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743188.shtml",
+      "title": "甘肃亮出风光家底 明确延链强链",
       "category": "综合",
-      "summary": "巴山蜀水，孕育人间烟火",
+      "summary": "中新网兰州12月5日电 (刘薛梅)甘肃的家底厚，风能、太阳能技术可开发量分别达4.7亿千瓦、13.86亿千瓦，规模均居全国前列，“十五五”开局，大力发展新能源及新能源装备制造产业不仅是能源绿色转型的重要支撑，更是甘肃培育壮大新质生产力的主攻方向。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743126.shtml",
-      "publishedAt": "2026-12-04T15:59:17.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743188.shtml",
+      "publishedAt": "2026-12-05T03:34:23.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +104,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743125.shtml",
-      "title": "美丽中国行丨物种盲盒开拆！10大雨林“明星”角色皮肤上线啦",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml",
+      "title": "数智赋能产教融合，启牛学堂携手河北金融学院共育金融人才",
       "category": "综合",
-      "summary": "不久前",
+      "summary": "12月3日，河北金融学院、启牛学堂集团校企合作交流会暨校企合作签约仪式在河北保定举行。双方围绕深化产教融合和数智赋能、创新人才培养模式、拓展校企合作领域等方面进行深入交流，并签署校企合作备忘录，共同推动教育资源与产业资源优势互补，促进人才培养与行业需求有效衔接。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743125.shtml",
-      "publishedAt": "2026-12-04T15:55:47.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml",
+      "publishedAt": "2026-12-05T03:33:53.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,14 +122,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml",
-      "title": "经合组织上调英国经济增长预期",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
+      "title": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
       "category": "综合",
-      "summary": "中新社伦敦12月4日电 (记者 欧阳开宇)经济合作与发展组织(OECD)4日发布最新经济展望报告，上调英国未来数年经济增长预期，指出英国经济韧性超预期，今明两年增速均将跑赢欧元区整体水平。",
+      "summary": "中国天气网讯 12月5日至8日，中东部将出现大范围雨雪天气，陕西中北部、甘肃南部、山西、河北北部、河南中北部、内蒙古中西部等局地有大到暴雪，河南南部、安徽中南部、江苏中南部、江西东部、浙江、福建北部等局地有大到暴雨；辽宁南部、山西东部等局地有冻雨；安徽、江苏、湖北、湖南、江西等局地有强对流天气；上述地区并伴有大幅降温。中央气象台12月5日发布暴雪、寒潮、强对",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml",
-      "publishedAt": "2026-12-04T15:49:14.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
+      "publishedAt": "2026-12-05T03:33:37.000Z",
       "tags": [
         "国内",
         "社会",
@@ -140,14 +140,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-04/10743121.shtml",
-      "title": "马来西亚SPM泄题案波及逾42万考生 政府将严厉追责",
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212716.shtml",
+      "title": "北京短池游泳世锦赛：张雨霏、余依婷晋级女子100米蝶泳决赛",
       "category": "综合",
-      "summary": "中新社吉隆坡12月4日电 (记者 刘育英)马来西亚2026年教育文凭考试(SPM)发生大规模泄题事件，已影响全国逾42万名考生。马来西亚总理安瓦尔4日要求加快印制替代试卷，争取于明年1月中旬前举行重考，并表示政府将严厉处理有关失信行为。",
+      "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743121.shtml",
-      "publishedAt": "2026-12-04T15:48:34.000Z",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212716.shtml",
+      "publishedAt": "2026-12-05T03:32:13.000Z",
       "tags": [
         "国内",
         "社会",
@@ -158,14 +158,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-04/10743117.shtml",
-      "title": "日本外宣机构“酷日本”将被撤销",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
+      "title": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
       "category": "综合",
-      "summary": "中新社东京12月4日电 (记者 朱晨曦)日本经济产业大臣赤泽亮正4日表示，由于对外宣传和推广机构“酷日本”亏损严重，日本政府拟提前撤销该机构，时间预计在2028年前后。",
+      "summary": "中新网12月5日电 综合日媒报道，随着高市政府日前推动强化防卫力量，防卫预算大幅增长及其资金来源引发日本政界和社会争议。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743117.shtml",
-      "publishedAt": "2026-12-04T15:46:38.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
+      "publishedAt": "2026-12-05T03:30:43.000Z",
       "tags": [
         "国内",
         "社会",
@@ -176,14 +176,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/fz/2026/12-04/10743124.shtml",
-      "title": "良法善治·回响｜普法有腔调",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/12-05/10743187.shtml",
+      "title": "侨界人士昆明座谈 共探云南咖啡产业发展路径",
       "category": "综合",
-      "summary": "普法，何以如此多彩？",
+      "summary": "中新网昆明12月5日电(白玲 易力)4日，“侨见昆明·兴业助侨”系列活动(第十期)“共话生长，链通价值——云南咖啡产业交流沙龙”在昆明举办。90余位侨界从业者、涉侨企业负责人、咖啡行业代表及留学归国创业者齐聚一堂，围绕云南咖啡种植、供应链、门店运营、品牌营销、合规风控等全链路展开交流。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-04/10743124.shtml",
-      "publishedAt": "2026-12-04T15:34:44.000Z",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743187.shtml",
+      "publishedAt": "2026-12-05T03:30:03.000Z",
       "tags": [
         "国内",
         "社会",
@@ -194,14 +194,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-04/10743123.shtml",
-      "title": "【中国游记】中式“量体裁衣”火了！外国人为啥爱来这里做衣服？",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743186.shtml",
+      "title": "西藏拉萨举办志愿服务主题活动 志愿者服务群众3000余人次",
       "category": "综合",
-      "summary": "在全球知名旅游测评网站Tripadvisor(猫途鹰)发布的上海必玩榜上，一个名为“南外滩轻纺面料市场”的地方高居第二位，人气仅次于外滩，超93%的网友给这里打出满分评分。",
+      "summary": "中新网拉萨12月5日电 (记者 贡桑拉姆)在第13个国家宪法日、第41个国际志愿者日到来之际，“青春志愿耀雪域·携手共建新西藏”主题活动4日在拉萨师范学院举行。来自拉萨市直机关，西部计划志愿者代表，高校青年志愿者等齐聚校园，以法治宣传凝聚团结力量，以志愿服务助力基层治理。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743123.shtml",
-      "publishedAt": "2026-12-04T15:31:08.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743186.shtml",
+      "publishedAt": "2026-12-05T03:29:35.000Z",
       "tags": [
         "国内",
         "社会",
@@ -212,14 +212,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml",
-      "title": "从产地标签到“小时级”出海：义乌市场如何通联全球",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
+      "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
       "category": "综合",
-      "summary": "中新网义乌12月4日电(陈文韬 董易鑫)在浙江义乌国际商贸城，选购一件毛绒玩具需要多久？",
+      "summary": "中新网12月5日电 据美联社消息以及美国司法部当地时间12月4日发布的公告，曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿因非法留存国防信息，被美国马里兰州联邦地区法院判处6个月监禁。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml",
-      "publishedAt": "2026-12-04T15:17:13.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
+      "publishedAt": "2026-12-05T03:24:30.000Z",
       "tags": [
         "国内",
         "社会",
@@ -230,14 +230,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743120.shtml",
-      "title": "“爷爷手写1000字退货申请书”疑为剧本，透支感动的流量生意做不得",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743177.shtml",
+      "title": "机构调查：英国建筑业指数回落 住宅建造大幅走弱",
       "category": "综合",
-      "summary": "近日，“浙江一爷爷手写退货申请书”的视频在社交平台走红。",
+      "summary": "中新网伦敦12月5日电 (记者 欧阳开宇)标普全球4日公布一项采购经理人指数(PMI)调查显示，11月英国建筑业PMI降至43.0，低于10月的43.6，为今年6月以来最低。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743120.shtml",
-      "publishedAt": "2026-12-04T15:15:33.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743177.shtml",
+      "publishedAt": "2026-12-05T03:14:42.000Z",
       "tags": [
         "国内",
         "社会",
@@ -248,14 +248,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743119.shtml",
-      "title": "别让“毛孩子”的便利，啃噬“真孩子”的权益",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743185.shtml",
+      "title": "百年骑楼作卷 海口艺术周让城市成开放式剧场",
       "category": "综合",
-      "summary": "近日，#狗试穿婴儿衣服后退货#登上热搜。有网友发帖“教学”称，婴儿服比宠物衣服更柔软，还“贴心”推荐码数，并表示如果不合身直接申请退货即可。",
+      "summary": "中新网海口12月5日电 (记者 张茜翼)4日晚，海口骑楼老街天后宫牌楼前，琼剧锣鼓点渐起，戏迷三三两两围拢。百年廊柱、南洋窗棂成了天然布景，《刁蛮公主》《秦香莲》等经典折子戏轮番上演。年轻游客在骑楼下，听见了琼剧的韵味。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743119.shtml",
-      "publishedAt": "2026-12-04T15:12:09.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743185.shtml",
+      "publishedAt": "2026-12-05T03:13:14.000Z",
       "tags": [
         "国内",
         "社会",
@@ -266,14 +266,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ydyl/2026/12-04/10743114.shtml",
-      "title": "海丝法务区福州片区涉外法律服务交流暨成果推介会举行",
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212712.shtml",
+      "title": "北京短池游泳世锦赛：李冰洁摘女子1500米自由泳铜牌",
       "category": "综合",
-      "summary": "中新网福州12月4日电 (郑江洛)4日，以“法聚海丝·共赢未来”为主题的第四届中国侨智发展大会系列活动——海丝法务区福州片区涉外法律服务交流暨成果推介会在福州举行。来自海内外的专家学者、法律工作者、涉外企业及侨商代表等近200人参加。",
+      "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10743114.shtml",
-      "publishedAt": "2026-12-04T14:45:47.000Z",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212712.shtml",
+      "publishedAt": "2026-12-05T03:12:51.000Z",
       "tags": [
         "国内",
         "社会",
@@ -284,14 +284,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743116.shtml",
-      "title": "中越边关残疾人体育交流活动举行 搭建跨境助残交流平台",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-05/10743184.shtml",
+      "title": "外国驻港领团探访皇岗口岸 感受大湾区联通活力",
       "category": "综合",
-      "summary": "中新网广西崇左12月4日电 (张广权)12月4日，2026年中越边关(崇左—谅山)残疾人事务(体育)交流活动在广西凭祥市举行。中越两国残疾人运动员同台竞技、切磋交流，以体育为桥增进情谊。",
+      "summary": "中新网香港12月5日电 (记者 戴小橦)外交部驻香港特别行政区特派员公署(简称“外交部驻港公署”)和香港特区政府保安局4日共同组织外国驻港领团参访重建后的皇岗口岸。外交部驻港公署副特派员花有、保安局副局长卓孝业、香港特区政府入境事务处处长郭俊峯及25位外国驻港总领事和19位领事共约60人参加。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743116.shtml",
-      "publishedAt": "2026-12-04T14:44:27.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743184.shtml",
+      "publishedAt": "2026-12-05T03:12:22.000Z",
       "tags": [
         "国内",
         "社会",
@@ -302,14 +302,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-04/10743115.shtml",
-      "title": "联合国粮农组织：11月全球食品价格指数环比下降1.3%",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743183.shtml",
+      "title": "铸牢中华民族共同体意识湖南文物古籍图片展示活动首展开展",
       "category": "综合",
-      "summary": "当地时间12月4日，联合国粮食及农业组织(粮农组织)发布的数据显示，受食糖和谷物价格回落影响，11月全球食品价格指数平均为132.0点，较10月修订值下降1.3%。这一指数仍比去年同期高5.4%，比2022年3月的历史峰值低17.6%。",
+      "summary": "中新网长沙12月5日电 (张雪盈)“石榴花开 同心筑梦”——铸牢中华民族共同体意识湖南文物古籍图片展示活动首展4日在长沙举行。106件跨越千年的湖湘文物古籍影像集中亮相，吸引民众驻足观展，沉浸式感悟中华文脉与民族团结力量。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743115.shtml",
-      "publishedAt": "2026-12-04T14:43:01.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743183.shtml",
+      "publishedAt": "2026-12-05T03:09:10.000Z",
       "tags": [
         "国内",
         "社会",
@@ -320,14 +320,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
-      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-05/10743182.shtml",
+      "title": "末节发力 吉林男篮力克辽宁拿下东北德比",
       "category": "综合",
-      "summary": "中新网珠海12月4日电 (记者 邓媛雯)珠海奕源半导体材料产业基地项目二期4日正式开工。该项目总投资约50亿元，规划建设年产50万片石英基板和40万片空白掩膜版的纵向一体化工厂，项目建成量产后，将形成规模化产供给能力，便于下游客户开展验证与批量导入，助力光刻材料产业配套体系完善。",
+      "summary": "中新网长春12月5日电 (刘栋 金乔)在4日晚进行的2026-2027赛季CBA常规赛第九轮比赛中，吉林长白山恩都里男篮主场114：106战胜辽宁本钢。吉林队半场落后，第三节完成反超，末节将领先优势扩大至两位数，守住胜局。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
-      "publishedAt": "2026-12-04T14:41:53.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743182.shtml",
+      "publishedAt": "2026-12-05T03:07:38.000Z",
       "tags": [
         "国内",
         "社会",
@@ -338,14 +338,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-04/10743112.shtml",
-      "title": "“海南鲜品”冬交会亮出品牌体系拓展海外市场",
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212708.shtml",
+      "title": "北京短池游泳世锦赛：徐嘉余获男子50米仰泳铜牌",
       "category": "综合",
-      "summary": "中新网海口12月4日电 (记者 王晓斌)2026年第29届中国(海南)国际热带农产品冬季交易会正在海口举办。在本届冬交会上，“海南鲜品”主题展示区正式向外界亮出其品质底牌，推出“标准+认证+检测+溯源”品牌体系。海南省副省长贾文涛在展会期间表示，海南正通过实施农产品区域公用品牌提升行动，稳步提升农产品的出口销量与附加值。",
+      "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743112.shtml",
-      "publishedAt": "2026-12-04T14:38:13.000Z",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212708.shtml",
+      "publishedAt": "2026-12-05T03:07:23.000Z",
       "tags": [
         "国内",
         "社会",
@@ -356,14 +356,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-04/10743111.shtml",
-      "title": "开辟算力“光速立交桥” 东南大学发布微波段可编程电磁衍射神经网络",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
+      "title": "武汉升级算力券政策 年度补贴总额提至1亿元",
       "category": "综合",
-      "summary": "中新网南京12月4日电 (吴涵玉 徐珊珊)12月3日，由中国科学院院士、东南大学教授崔铁军指导，东南大学马骞、刘彻副研究员共同研发的微波段可编程电磁衍射神经网络正式发布。该技术突破传统数字计算瓶颈，以电磁衍射神经网络开辟“光速立交桥”式的高速低功耗全新计算路径，在算力领域未来应用前景广阔。",
+      "summary": "中新网武汉12月5日电 (余哲 陈雅岚 熊欢)算力总规模达10460P，汇聚45家算力供给方；年度算力券补贴总额跃升至1亿元……在人工智能浪潮下，武汉正以“真金白银”与“硬核算力”筑牢数智发展基石。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743111.shtml",
-      "publishedAt": "2026-12-04T14:36:39.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
+      "publishedAt": "2026-12-05T03:05:39.000Z",
       "tags": [
         "国内",
         "社会",
@@ -374,14 +374,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-04/10743110.shtml",
-      "title": "2026都会型大学全球联盟年会在澳门举行 专家共议城市治理转型创新",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743166.shtml",
+      "title": "物鉴初心丨“人民的苹果”映照为民初心",
       "category": "综合",
-      "summary": "中新网澳门12月4日电 (记者 郑嘉伟)2026都会型大学全球联盟(GCMU)年会暨第27届亚洲大城市校际研讨会(IUSAM)4日在澳门城市大学开幕。200余名来自全球高校的管理者和专家学者共同探讨城市规划与治理转型创新。",
+      "summary": "2022年8月，习近平总书记来到位于辽宁省锦州市的辽沈战役纪念馆。英烈馆内，习近平总书记驻足在一面“仁义之师”的锦旗前。这面锦旗长108厘米、宽78厘米。它背后，有着一个关于“人民的苹果”的感人故事。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10743110.shtml",
-      "publishedAt": "2026-12-04T14:36:21.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743166.shtml",
+      "publishedAt": "2026-12-05T03:05:09.000Z",
       "tags": [
         "国内",
         "社会",
@@ -392,14 +392,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-04/10743109.shtml",
-      "title": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743167.shtml",
+      "title": "学而时习之｜加强宪法实施和监督",
       "category": "综合",
-      "summary": "中新网广州12月4日电 (记者 郭军)据广东金融监管局4日通报，近日，该局与广东省发展改革委联合印发《辖内政策性银行与地方法人机构深化同业合作拓展金融服务助力广东经济金融高质量发展实施方案》(以下简称《实施方案》)，通过引导辖内政策性银行与地方法人机构深化合作，构建政策赋能、优势互补、资源共享、风险共防、互利共赢的常态化合作格局，全面激活区域金融服务潜能。",
+      "summary": "宪法是国家的根本法，是治国安邦的总章程，是党和人民意志的集中体现，具有最高的法律地位、法律权威、法律效力。在第十三个国家宪法日到来之际，一起重温习近平总书记关于宪法的重要论述。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743109.shtml",
-      "publishedAt": "2026-12-04T14:34:04.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743167.shtml",
+      "publishedAt": "2026-12-05T03:04:27.000Z",
       "tags": [
         "国内",
         "社会",
@@ -410,14 +410,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-04/10743108.shtml",
-      "title": "卫星互联网加速“上车” 业界呼吁破解规模化瓶颈",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-05/10743180.shtml",
+      "title": "聚焦组学与AI融合 2026生命组学大会在深开幕",
       "category": "综合",
-      "summary": "中新网重庆12月4日电(黄维正)“卫星互联网与车载终端的融合已从概念验证走向规模化应用，技术融合持续深化、应用场景不断拓展。”4日，卫星互联网车载融合应用发展会议在重庆悦来国际会议中心举行。会上，重庆信息通信研究院副院长戴超道出产业发展新阶段。",
+      "summary": "中新网深圳12月5日电 (记者 索有为)2026生命组学大会(LOC2026)4日在深圳开幕，大会以“从测量到预测：AI时代的生命组学”为主题，汇聚了300多位国内外知名学者、高校院所研究者、临床专家与产业代表，共探生命科学与AI融合的新路径。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743108.shtml",
-      "publishedAt": "2026-12-04T14:33:06.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743180.shtml",
+      "publishedAt": "2026-12-05T03:04:11.000Z",
       "tags": [
         "国内",
         "社会",
@@ -428,14 +428,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-04/10743107.shtml",
-      "title": "贵州“村舞”亮相印尼 向世界讲述“魅力黔西南”故事",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
+      "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
       "category": "综合",
-      "summary": "中新网贵州兴义12月4日电 (韦夏夏)12月3日至7日，带着贵州省黔西南布依族苗族自治州浓郁多彩的民族风情，贵州“村舞”艺术团远赴印度尼西亚，开展文化交流展演，向海外生动展示魅力黔西南的民族文化风采。",
+      "summary": "中新社北京12月5日电 综合消息：乌克兰首都基辅当地时间4日遭弹道导弹和无人机袭击，造成至少2人死亡、12人受伤。欧盟、北约、乌克兰及五个欧洲国家的代表4日发表联合声明，呼吁俄罗斯尽快确定和平谈判的日期。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743107.shtml",
-      "publishedAt": "2026-12-04T14:31:28.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
+      "publishedAt": "2026-12-05T03:03:17.000Z",
       "tags": [
         "国内",
         "社会",
@@ -446,14 +446,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743106.shtml",
-      "title": "云南算力金属产业如何发展？院士专家与行业代表出谋划策",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743176.shtml",
+      "title": "皇城根下赶一场养生局 隆福寺街区开中医药文旅融合市集",
       "category": "综合",
-      "summary": "中新网云南腾冲12月4日电 (记者 韩帅南)12月4日，2026腾冲科学家论坛·算力金属产业研讨会暨稀贵金属论坛在云南腾冲举办，院士专家、行业代表共商云南算力金属产业发展路径。",
+      "summary": "中新网北京12月5日电 艾草的清苦混着草本茶饮的回甘，在初冬的隆福寺街区弥漫开来。问诊台前排起长队，年轻人在香囊摊位前细细挑选……由东城区卫健委指导、景山街道主办的“皇城根下·百草生香——东城区隆福寺街区中医药文旅融合促消费市集”4日在北京开市。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743106.shtml",
-      "publishedAt": "2026-12-04T14:31:08.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743176.shtml",
+      "publishedAt": "2026-12-05T03:02:53.000Z",
       "tags": [
         "国内",
         "社会",
@@ -464,14 +464,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743105.shtml",
-      "title": "黄土塬上“绣”通途 兰州中通道缘何先行通车",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743201.shtml",
+      "title": "美军一架F-16战机在霍尔木兹海峡附近坠毁",
       "category": "综合",
-      "summary": "中新网兰州12月4日电 (戴文昌)初冬时节，兰州经开区收费站寒风阵阵，一条崭新高速公路沿黄土塬起伏延展。4日，由中铁城投投资建设的G1816乌玛高速兰州中通道北环路连接线23.4公里路段建成通车仪式举行，项目累计通车里程达到41.7公里，新区南收费站至兰州北环路单程车程缩短约半小时。",
+      "summary": "中新社华盛顿12月4日电 多家美国媒体4日晚报道称，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员已获救。美国总统特朗普随后向媒体证实了这一消息。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743105.shtml",
-      "publishedAt": "2026-12-04T14:26:04.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743201.shtml",
+      "publishedAt": "2026-12-05T03:02:23.000Z",
       "tags": [
         "国内",
         "社会",
@@ -482,14 +482,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743104.shtml",
-      "title": "第十三个国家宪法日：四川青年把人大制度“答”进心里",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-05/10743171.shtml",
+      "title": "逾百名粤港澳大湾区沙滩足球运动员阳江竞技",
       "category": "综合",
-      "summary": "中新网成都12月4日电 (单鹏)12月4日是第十三个国家宪法日。当天，在成都大学东盟艺术中心，100多名高校学生手握答题器，展开了一场关于人民代表大会制度的知识较量。",
+      "summary": "中新网阳江12月5日电 (记者 张璐)2026粤港澳大湾区海洋运动会沙滩足球比赛(简称“赛事”)4日在阳江市海陵岛螺洲公园开赛。来自粤港澳大湾区的9支队伍、155名运动员及相关人员齐聚海陵岛，在碧海金沙之间展开速度与力量的较量。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743104.shtml",
-      "publishedAt": "2026-12-04T14:25:54.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743171.shtml",
+      "publishedAt": "2026-12-05T03:02:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -500,14 +500,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-04/10743102.shtml",
-      "title": "14人获2026腾冲青年科学家奖 首设“未解之问”时间胶囊封存仪式",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-05/10743189.shtml",
+      "title": "秦腔剧目《昭君行》亮相第十届巴黎中国戏曲节",
       "category": "综合",
-      "summary": "中新网云南腾冲12月4日电 (记者 韩帅南)12月4日，2026腾冲科学家论坛·青年科学家论坛在云南省腾冲市举办。开幕式现场举行2026腾冲青年科学家奖颁奖典礼，14名青年科技工作者获奖。",
+      "summary": "中新网巴黎12月5日电 西安易俗社的秦腔剧目《昭君行》当地时间3日在法国吉美国立亚洲艺术博物馆剧场精彩上演。该剧作为第十届巴黎中国戏曲节的重要演出之一，为法国观众带来了一场具有鲜明中国西北地域特色的戏曲艺术盛宴。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743102.shtml",
-      "publishedAt": "2026-12-04T14:25:34.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743189.shtml",
+      "publishedAt": "2026-12-05T03:01:47.000Z",
       "tags": [
         "国内",
         "社会",
@@ -518,14 +518,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743101.shtml",
-      "title": "以青年之眼观城 79部影像作品亮相广州巡展",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-05/10743170.shtml",
+      "title": "中国海军三艘主战舰艇集中抵达广东珠海参加航展",
       "category": "综合",
-      "summary": "中新网广州12月4日电 (记者 蔡敏婕)第八届广州(国际)城市影像大赛巡展活动4日在广州举办。本届大赛面向全球影像创作者征集作品，经评审团多轮评审，最终79部作品获奖。",
+      "summary": "中新网珠海12月5日电 (记者 蔡敏婕)5日，由中国人民解放军海军湖北舰、黄山舰、183舰组成的舰艇编队，携多型舰载航空装备、两栖作战装备，集中抵达广东珠海，参加第十六届中国国际航空航天博览会，军地有关部门位现场举行欢迎仪式。至此，参加本届珠海航展的海军多型武器装备已基本就位。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743101.shtml",
-      "publishedAt": "2026-12-04T14:20:16.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743170.shtml",
+      "publishedAt": "2026-12-05T03:01:01.000Z",
       "tags": [
         "国内",
         "社会",
@@ -536,14 +536,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-04/10743100.shtml",
-      "title": "两岸近400人齐聚汕头 汕台公益音乐交流会暖音传爱",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-05/10743206.shtml",
+      "title": "沈海高速一隧道发生事故 致22人遇难",
       "category": "综合",
-      "summary": "中新网汕头12月4日电 (李怡青 林大森 陈镇锋)在第35个国际残疾人日来临之际，由中共汕头市委台湾工作办公室、汕头市残疾人联合会共同主办的2026“汕台同韵·暖音传爱”国际残疾人日公益音乐交流会4日在汕头市举办。",
+      "summary": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)福建省宁德福鼎市应急管理局5日发布通报称，沈海高速一隧道发生事故，导致22人遇难。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743100.shtml",
-      "publishedAt": "2026-12-04T14:19:16.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743206.shtml",
+      "publishedAt": "2026-12-05T03:00:17.000Z",
       "tags": [
         "国内",
         "社会",
@@ -554,20 +554,163 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-04/10743086.shtml",
-      "title": "2026国际汽联会员代表大会及颁奖活动将首次落户中国",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-05/10743205.shtml",
+      "title": "大学生理财：如何守好“青春钱包”",
       "category": "综合",
-      "summary": "中新网上海12月4日电 (记者 缪璐)上海市体育局4日发布消息称，2026国际汽车联合会(FIA)会员代表大会及颁奖活动将于12月8日至12日在上海举行。这是这场被称为赛车界“奥斯卡”的年度盛会首次落户中国。",
+      "summary": "月初生活费刚到账，没过几天就花掉大半；到了月底，只能靠泡面“续命”。江西师范大学大四学生林晓回忆，刚上大学时就是如此。一次她向室友借钱应急时，对方随口问了一句：“这才月初，你的钱花哪了？”",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-04/10743086.shtml",
-      "publishedAt": "2026-12-04T14:18:26.000Z",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743205.shtml",
+      "publishedAt": "2026-12-05T02:55:47.000Z",
       "tags": [
         "国内",
         "社会",
         "财经",
         "教育",
         "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad#0",
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "category": "国际",
+      "summary": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T00:14:03.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143313",
+      "title": "【世界进行时】2026年12月4日",
+      "category": "国际",
+      "summary": "本期要点：古特雷斯警告非洲之角饥饿威胁加剧；联合国人权报告指控以色列在黎巴嫩犯有战争罪和危害人类罪；加沙暴雨洪灾造成严重影响；国际刑事法院开庭审理菲律宾前总统杜特尔特案；《禁止核武器条约》缔约国举行首次审议会议；开发署：全球人类发展进程受阻 最贫穷国家落后最严重；被占领土上超过5.64万户乌克兰家庭面临房产被俄罗斯没收的风险；西非再现海难，百余人遇难。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143313",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143311",
+      "title": "世卫组织警告加沙疑似脑膜炎病例激增 婴儿占七成",
+      "category": "国际",
+      "summary": "世界卫生组织周五表示，自10月中旬以来，加沙地带已报告超过570例疑似脑膜炎病例，是去年同期的四倍，其中婴儿占病例总数的70%，同期已有3人死亡。世卫组织警告称，随着气温骤降，加沙生活条件恶化、医疗物资和能源短缺，疾病传播风险进一步增加。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143311",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143310",
+      "title": "联合国难民署确认发生网络安全事件 约66万人个人数据可能泄露",
+      "category": "国际",
+      "summary": "联合国难民署确认，其“难民健康综合信息系统”发生网络安全事件。一名外部威胁行为者利用该平台的漏洞，未经授权访问了系统存储的个人及健康相关数据，可能影响约66万人，其中包括来自11个国家的约14万人，其数据包含敏感健康信息。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143310",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143309",
+      "title": "国际癌症研究机构将吸食大麻列为“可能对人类致癌”",
+      "category": "国际",
+      "summary": "隶属于世界卫生组织的国际癌症研究机构有关专题论文的会议近期对吸食大麻的评估结果已发表于《柳叶刀·肿瘤学》杂志。这篇综述文章介绍了国际癌症研究机构有关专题论文的第143次会议的评估结论：工作组将吸食大麻归类为“可能对人类致癌”。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143309",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143308",
+      "title": "利比亚人权捍卫者拉姆卢姆获联合国难民署南森难民奖",
+      "category": "国际",
+      "summary": "联合国难民署周五宣布，来自利比亚的人权捍卫者塔雷克·拉姆卢姆荣获2026年南森难民奖全球奖项。另有四位来自欧洲、亚洲及太平洋地区、非洲和美洲的获奖者，因在保护和支持被迫流离失所者方面作出的贡献获得表彰。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143308",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143307",
+      "title": "粮农组织食品价格指数11月下跌 玉米和糖价大幅下降",
+      "category": "国际",
+      "summary": "联合国粮食及农业组织周五发布的最新数据显示，受谷物和糖价下跌带动，全球食品大宗商品价格基准指数11月环比下降1.3%，但仍高于去年同期水平。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143307",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143306",
+      "title": "全球贸易总额2026年预计再创历史新高 但增长集中在特定经济体和行业",
+      "category": "国际",
+      "summary": "联合国贸易和发展会议周五发布的最新《全球贸易动态》报告指出，预计2026年全球贸易总额将达到约41万亿美元，较2025年增长超过5万亿美元，再创历史新高。然而，贸易增长主要受到价格上涨和人工智能相关商品贸易快速增长的推动，增长在不同经济体、行业和贸易伙伴之间日益集中，全球贸易失衡也在持续扩大。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143306",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -625,7 +768,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad#1",
       "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
       "category": "国际",
       "summary": "聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。",
@@ -984,23 +1127,6 @@
       "sourceId": "bbc-zh",
       "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T04:41:13.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad#1",
-      "title": "黃仁勳將公開作證 美國議員稱其證詞與英偉達首席律師不一致",
-      "category": "国际",
-      "summary": "黃仁勳預計周四再接受美國國會議員質詢，而這次將是一場向公眾開放並進行網絡直播的聽證會。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T04:13:37.000Z",
       "tags": [
         "国际",
         "商业",
@@ -1489,24 +1615,6 @@
       "hot": false
     },
     {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143279",
-      "title": "联合国报告：科技正在改变人口贩运方式 以诈骗活动为目的的人口贩运日益加剧",
-      "category": "国际",
-      "summary": "联合国毒品和犯罪问题办公室周一发布的《2026年全球人口贩运问题报告》指出，包括人工智能在内的技术正在推动人口贩运方式发生深刻变化，改变人口贩运者招募、控制和剥削受害者并从中牟利的方式。以运营诈骗活动为目的的人口贩运在全球范围内日益加剧。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143279",
-      "publishedAt": "2026-11-30T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad#2",
       "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
       "category": "国际",
@@ -1524,24 +1632,6 @@
       "hot": false
     },
     {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143278",
-      "title": "以色列空袭加沙诊所致两名无国界医生组织工作人员死亡 联合国予以谴责",
-      "category": "国际",
-      "summary": "联合国秘书长古特雷斯发表声明，对以色列11月27日晚间使用无人机袭击加沙城一处“无国界医生”组织诊所、导致该组织两名工作人员遇难表示震惊和悲痛，并向这一联合国重要合作伙伴及其工作人员表示声援。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143278",
-      "publishedAt": "2026-11-29T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad#2",
       "title": "台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長",
       "category": "国际",
@@ -1555,24 +1645,6 @@
         "商业",
         "科技",
         "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143275",
-      "title": "【子午播报】2026年11月28日",
-      "category": "国际",
-      "summary": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，联合国气候谈判无果而终，古特雷斯警告科学不容置疑；地球正在变热，饥饿正在蔓延，联合国警告：16个地区面临严重粮食危机；声援巴勒斯坦人民国际日，秘书长呼吁落实合法自决权、推进两国方案。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143275",
-      "publishedAt": "2026-11-28T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
       ],
       "hot": false
     },
@@ -1607,78 +1679,6 @@
         "育儿",
         "家庭",
         "公共卫生"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143277",
-      "title": "【世界进行时】2026年11月27日",
-      "category": "国际",
-      "summary": "本期要点：COP31气候谈判无果而终：古特雷斯警告“科学不容置疑”；古特雷斯呼吁就全球人工智能安全框架展开磋商，警告将出现历史性的权力转移；安理会讨论乌克兰局势；世卫组织总干事谭德塞访问古巴，宣布提供200万美元疫苗支持及医疗设备。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143277",
-      "publishedAt": "2026-11-27T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143274",
-      "title": "全球麻疹死亡人数降至历史新低 但疫苗接种缺口威胁防控进展",
-      "category": "国际",
-      "summary": "世界卫生组织周五发布报告指出，2025年全球估计有7.2万人死于麻疹，较2000年减少91%，降至历史最低水平。自2000年以来，麻疹疫苗已挽救超过6000万人的生命。然而，许多国家疫苗接种覆盖率不足且分布不均，麻疹防控进展面临风险。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143274",
-      "publishedAt": "2026-11-27T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143273",
-      "title": "世卫组织更新埃博拉疫情应对建议 呼吁加强安全措施并加快疫苗和治疗研究",
-      "category": "国际",
-      "summary": "世界卫生组织周五发布更新版埃博拉疫情应对建议，呼吁刚果民主共和国加强疫情防控和安全措施，同时加快候选疫苗和治疗方法的临床试验进程。世卫组织总干事谭德塞认定，由本迪布焦型埃博拉病毒病引发的此次疫情仍构成“国际关注的突发公共卫生事件”。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143273",
-      "publishedAt": "2026-11-27T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143271",
-      "title": "厄尔尼诺加剧全球饥饿风险 南部非洲和中美洲新增热点地区",
-      "category": "国际",
-      "summary": "联合国粮食及农业组织和联合国世界粮食计划署周五警告称，厄尔尼诺现象正在加剧全球粮食危机，南部非洲和中美洲干旱走廊已被列入饥饿热点地区名单。预计2026年12月至2027年5月期间，这些地区的急性粮食不安全状况将显著恶化。两机构同时指出，苏丹和南苏丹部分地区存在饥荒风险。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143271",
-      "publishedAt": "2026-11-27T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
       ],
       "hot": false
     },
