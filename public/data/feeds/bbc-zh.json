@@ -5,6 +5,13 @@
   "title": "BBC 中文",
   "items": [
     {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad#0",
+      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
+      "meta": "BBC 中文 · 2026/12/16",
+      "url": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-16T11:36:10.000Z"
+    },
+    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad#0",
       "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
       "meta": "BBC 中文 · 2026/12/16",
@@ -19,7 +26,7 @@
       "publishedAt": "2026-12-16T06:00:13.000Z"
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#1",
       "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
       "meta": "BBC 中文 · 2026/12/16",
       "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
@@ -94,13 +101,6 @@
       "meta": "BBC 中文 · 2026/12/15",
       "url": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-15T00:00:51.000Z"
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad#1",
-      "title": "「雙城論壇」：蔣萬安連任後首次在台北舉行 有哪些看點？",
-      "meta": "BBC 中文 · 2026/12/14",
-      "url": "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T09:13:09.000Z"
     },
     {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad#4",
@@ -215,6 +215,6 @@
       "publishedAt": "2026-12-03T12:28:41.000Z"
     }
   ],
-  "updatedAt": "2026-12-16T06:59:03.724Z",
+  "updatedAt": "2026-12-16T18:57:58.413Z",
   "provider": "OneBench 公共资讯快照"
 }
