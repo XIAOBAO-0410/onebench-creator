@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:38:48.644Z",
-  "expiresAt": "2026-12-17T22:38:48.644Z",
+  "generatedAt": "2026-12-17T22:09:35.764Z",
+  "expiresAt": "2026-12-18T04:09:35.764Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-18/10750732.shtml",
+      "title": "中国团队分子筛“极微观”研究获突破 实现从“推测”到原子尺度“观测”",
+      "category": "综合",
+      "summary": "中新网北京12月18日电 (记者 孙自法)“向极微观深入”是当代科学研究的重要方向，也是工业分离领域分子筛材料亟待研究破解、挖掘应用潜力的难题。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750732.shtml",
+      "publishedAt": "2026-12-17T19:05:39.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
+      "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+      "category": "综合",
+      "summary": "中新社莫斯科12月17日电 俄罗斯总统普京17日在俄国防部部务委员会扩大会议上表示，北约持续扩张军事设施、在俄边境附近部署进攻性武器，并以“虚构威胁”为借口对俄实施“全面遏制”，俄方将作出回应，在受到威胁的方向部署相应兵力。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
+      "publishedAt": "2026-12-17T19:01:41.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
       "title": "欧盟对俄罗斯发起第22轮制裁",
@@ -570,38 +606,56 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-17/10750679.shtml",
-      "title": "菲律宾中东部9处海域受赤潮影响 贝类及小虾禁采禁食",
-      "category": "综合",
-      "summary": "中新网马尼拉12月17日电 菲律宾渔业和水产资源局17日表示，该国中东部东维萨亚斯地区受赤潮影响的海域已增至9处，涉及萨马省、莱特省、东萨马省和比利兰省。有关部门提醒民众，禁止采集、销售和食用受影响海域的贝类及小虾。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750679.shtml",
-      "publishedAt": "2026-12-17T13:48:30.000Z",
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143377",
+      "title": "安理会聚焦巴以局势：定居点扩张与加沙人道危机引发各方关切",
+      "category": "国际",
+      "summary": "安理会周四举行会议，审议秘书长关于第2334号决议执行情况的季度报告。联合国助理秘书长希阿里在通报中指出，约旦河西岸包括东耶路撒冷在内的地区局势持续恶化，定居点扩张和定居者暴力不断加剧；加沙地带虽然已实施停火，但人道主义局势依然严峻。巴勒斯坦、以色列以及美国、英国、法国、俄罗斯和中国代表分别阐述了各自立场。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143377",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
       "tags": [
-        "国内",
-        "社会",
-        "财经",
+        "国际",
+        "公共政策",
         "教育",
-        "健康"
+        "健康",
+        "环境"
       ],
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-17/10750692.shtml",
-      "title": "粤港澳三地警方同台竞技 大湾区警察运动会在穗举办",
-      "category": "综合",
-      "summary": "中新网广州12月17日电 (记者 方伟彬)12月14日至17日，由广东省公安厅主办，广州市公安局承办的第四届粤港澳大湾区警察运动会在广州举办。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750692.shtml",
-      "publishedAt": "2026-12-17T13:47:24.000Z",
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143376",
+      "title": "戈兰联合国阵地遭炮击致四名尼泊尔维和人员遇难 安理会及秘书长要求彻查",
+      "category": "国际",
+      "summary": "联合国秘书长古特雷斯周四强烈谴责前一天发生在戈兰分离区的一起袭击事件。联合国脱离接触观察员部队一处阵地遭到炮击，造成四名尼泊尔维和人员遇难、另有十一人受伤。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143376",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
       "tags": [
-        "国内",
-        "社会",
-        "财经",
+        "国际",
+        "公共政策",
         "教育",
-        "健康"
+        "健康",
+        "环境"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143375",
+      "title": "也门：人权高专警告塔伊兹被围困平民面临灾难性困境",
+      "category": "国际",
+      "summary": "联合国人权事务高级专员蒂尔克周四警告说，被困在也门塔伊兹的平民所面临的困境已达到危机临界点。他呼吁冲突各方保护平民，重新开放通往当地的通道，包括商业交通，并确保人道主义救援畅通无阻。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143375",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -1561,24 +1615,6 @@
       "hot": false
     },
     {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143342",
-      "title": "【子午播报】2026年12月11日",
-      "category": "国际",
-      "summary": "纽约时间零点，北京时间13点，欢迎收看《联合国子午播报》。本期节目您将看到，古特雷斯表示，安理会“瘫痪”导致下一任秘书长人选久拖未决；八十年前的今天，联合国儿童基金会成立；二十美元，在联合国市集能淘到什么礼物？挑战开始！",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143342",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad#4",
       "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
       "category": "国际",
@@ -1643,42 +1679,6 @@
         "商业",
         "科技",
         "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143341",
-      "title": "印度打击人口贩运先驱荣获国际移民组织首届“十字路口”奖",
-      "category": "国际",
-      "summary": "印度打击人口贩运先驱哈西娜·卡尔比赫荣获国际移民组织首届“十字路口”奖。三十多年来，她通过推动政府、执法部门和民间社会合作，帮助南亚和东南亚地区约7.4万名人口贩运和剥削幸存者重建生活。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143341",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143340",
-      "title": "联合国警告：随着新风险的出现，预防种族灭绝需要加大投入",
-      "category": "国际",
-      "summary": "联合国预防灭绝种族问题特别顾问周四警告说，在全球紧张局势加剧、技术快速变革以及国际法律秩序面临挑战的背景下，国际社会必须加大对预防种族灭绝工作的投入。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143340",
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
       ],
       "hot": false
     },
