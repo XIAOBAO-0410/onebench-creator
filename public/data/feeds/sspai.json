@@ -5,6 +5,34 @@
   "title": "少数派",
   "items": [
     {
+      "id": "sspai-https://sspai.com/post/120090",
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "meta": "少数派 · 2026/12/17",
+      "url": "https://sspai.com/post/120090",
+      "publishedAt": "2026-12-17T06:16:18.000Z"
+    },
+    {
+      "id": "sspai-https://sspai.com/post/120850",
+      "title": "趁着年底，我们把几款复古周边做成了盲盒",
+      "meta": "少数派 · 2026/12/17",
+      "url": "https://sspai.com/post/120850",
+      "publishedAt": "2026-12-17T04:24:13.000Z"
+    },
+    {
+      "id": "sspai-https://sspai.com/post/120537",
+      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+      "meta": "少数派 · 2026/12/17",
+      "url": "https://sspai.com/post/120537",
+      "publishedAt": "2026-12-17T03:30:39.000Z"
+    },
+    {
+      "id": "sspai-https://sspai.com/post/120876",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "meta": "少数派 · 2026/12/17",
+      "url": "https://sspai.com/post/120876",
+      "publishedAt": "2026-12-17T00:40:09.000Z"
+    },
+    {
       "id": "sspai-https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
       "title": "有关后量子加密，你值得了解的这些事",
       "meta": "少数派 · 2026/12/16",
@@ -45,36 +73,8 @@
       "meta": "少数派 · 2026/12/15",
       "url": "https://sspai.com/post/120587",
       "publishedAt": "2026-12-15T07:37:45.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/120730",
-      "title": "这个跨年夜，来贵阳和科技一起过节",
-      "meta": "少数派 · 2026/12/15",
-      "url": "https://sspai.com/post/120730",
-      "publishedAt": "2026-12-15T03:57:18.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/118404",
-      "title": "国行 Apple 智能正式发布：这些功能已经准备好",
-      "meta": "少数派 · 2026/12/15",
-      "url": "https://sspai.com/post/118404",
-      "publishedAt": "2026-12-15T02:45:02.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/120675",
-      "title": "派评 | 近期值得关注的 App",
-      "meta": "少数派 · 2026/12/14",
-      "url": "https://sspai.com/post/120675",
-      "publishedAt": "2026-12-14T09:40:50.000Z"
-    },
-    {
-      "id": "sspai-https://sspai.com/post/120661",
-      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-      "meta": "少数派 · 2026/12/14",
-      "url": "https://sspai.com/post/120661",
-      "publishedAt": "2026-12-14T08:12:46.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T01:25:46.029Z",
+  "updatedAt": "2026-12-17T08:30:39.404Z",
   "provider": "OneBench 公共资讯快照"
 }
