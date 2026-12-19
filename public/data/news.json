@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T14:15:22.837Z",
-  "expiresAt": "2026-12-19T20:15:22.837Z",
+  "generatedAt": "2026-12-19T18:34:22.399Z",
+  "expiresAt": "2026-12-20T00:34:22.399Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,258 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
+      "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
+      "category": "综合",
+      "summary": "2026年接近尾声，公司年会、亲友聚餐接踵而至。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
+      "publishedAt": "2026-12-19T15:48:03.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
+      "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
+      "category": "综合",
+      "summary": "中新网北京12月19日电(记者 上官云)转眼之间，新的一年似乎已近在眼前。近日，“2027立春除夕春节连一块了”登上热搜，有人感叹时光匆匆，也有人期待不久之后的春节。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
+      "publishedAt": "2026-12-19T15:27:24.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
+      "title": "澳门特区政府公布2026年度授勋名单",
+      "category": "综合",
+      "summary": "中新社澳门12月19日电 澳门特区政府19日根据勋章、奖章和奖状提名委员会的建议，公布2026年度授勋名单，表彰相关人士及实体在个人成就、社会贡献或服务澳门特区方面的杰出表现。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
+      "publishedAt": "2026-12-19T14:56:58.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
+      "title": "今天，我们为什么需要社区景点？",
+      "category": "综合",
+      "summary": "今天，我们为什么需要社区景点？|文旅观察",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
+      "publishedAt": "2026-12-19T14:54:22.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
+      "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+      "category": "综合",
+      "summary": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
+      "publishedAt": "2026-12-19T14:48:04.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml",
+      "title": "借力冰雪盛会 走好赛旅融合绿色发展之路",
+      "category": "综合",
+      "summary": "冰雪微笑曲线 | 借力冰雪盛会 走好赛旅融合绿色发展之路",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml",
+      "publishedAt": "2026-12-19T14:47:26.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
+      "title": "7名军人在俄军方医院火灾中死亡",
+      "category": "综合",
+      "summary": "俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
+      "publishedAt": "2026-12-19T14:35:13.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "title": "解读中央经济工作会议：进出口增长如何延续？",
+      "category": "综合",
+      "summary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "publishedAt": "2026-12-19T14:33:47.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
+      "title": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
+      "category": "综合",
+      "summary": "中新社江西庐山12月19日电 (记者 李韵涵)第七届庐山国际爱情电影周19日晚在江西庐山开幕。即日起至25日，近50部中外影片将在此集中展映。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
+      "publishedAt": "2026-12-19T14:26:44.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml",
+      "title": "怒江大峡谷多民族共庆千年“阔时”节",
+      "category": "综合",
+      "summary": "中新社云南怒江12月19日电 (记者 陈静)19日晚，万人齐聚云南省怒江州泸水市怒江民族体育馆，傈僳族、怒族、普米族、独龙族等民族在“阔时”节主题文艺晚会上同台歌舞，共同迎接傈僳族新年的到来。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml",
+      "publishedAt": "2026-12-19T14:26:30.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+      "title": "中外专家共议具身智能落地“最后一公里”",
+      "category": "综合",
+      "summary": "中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+      "publishedAt": "2026-12-19T14:21:06.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
+      "title": "中国建成世界最大规模强流质子超导直线加速器",
+      "category": "综合",
+      "summary": "中新社北京12月19日电 (记者 孙自法)记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
+      "publishedAt": "2026-12-19T14:21:02.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
+      "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
+      "category": "综合",
+      "summary": "习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
+      "publishedAt": "2026-12-19T14:12:29.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "title": "持续筑牢农业农村发展基础",
+      "category": "综合",
+      "summary": "刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "publishedAt": "2026-12-19T14:12:11.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
       "title": "风雪山路间，救灾物资接力向前",
@@ -310,258 +562,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751783.shtml",
       "publishedAt": "2026-12-19T13:22:32.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751788.shtml",
-      "title": "“画与时变——任伯年绘画艺术展”在辽宁大连开展",
-      "category": "综合",
-      "summary": "中新网大连12月19日电 (记者 杨毅)由旅顺博物馆主办，辽宁省博物馆、沈阳故宫博物院和青岛市博物馆协办的“画与时变——任伯年绘画艺术展”19日在旅顺博物馆分馆正式开展。此次展览共展出四馆收藏珍贵书画文物56件，介绍海派巨擘任伯年传奇的人生经历和杰出的艺术成就。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751788.shtml",
-      "publishedAt": "2026-12-19T13:21:54.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-19/10751772.shtml",
-      "title": "中国田径协会10公里精英赛将在东极抚远迎新首跑",
-      "category": "综合",
-      "summary": "中新网哈尔滨12月19日电(王妮娜 胡耘翰)12月19日，2027中国田径协会10公里精英赛(佳木斯·抚远)暨第八届东极迎新跑新闻发布会在哈尔滨召开。赛事将于2027年1月1日8时30分在佳木斯抚远鸣枪，面向全国招募2000名选手。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751772.shtml",
-      "publishedAt": "2026-12-19T13:21:28.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751786.shtml",
-      "title": "“天桥一号·星空间”揭幕 写字楼里将“长”出18座剧场",
-      "category": "综合",
-      "summary": "中新网北京12月19日电 (记者 应妮)当原创环境式音乐剧《西风》在甲戌庚剧场长风过境，位于北京市西城区天桥南大街1号的“天桥一号·星空间”17日晚正式开业。在揭幕现场，“中央戏剧学院校外实践教学基地”“北京舞蹈学院艺术实践基地”也同时揭牌。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751786.shtml",
-      "publishedAt": "2026-12-19T13:21:20.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-19/10751778.shtml",
-      "title": "中国香港奥林匹克学院哈尔滨冰雪研学营开营",
-      "category": "综合",
-      "summary": "中新网哈尔滨12月19日电 (张显峰)12月19日，哈尔滨体育学院(国家冰雪运动学院)(以下简称“哈体院”)举行中国香港奥林匹克学院哈尔滨冰雪研学营开营仪式，30名香港学子开启沉浸式冰雪研学之旅，深化龙港青年体育文化交流。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751778.shtml",
-      "publishedAt": "2026-12-19T13:20:58.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-19/10751781.shtml",
-      "title": "粤港澳科普机构携手推进湾区科普研学服务规范",
-      "category": "综合",
-      "summary": "中新网珠海12月19日电 (记者 王坚)来自粤港澳大湾区32家科普单位代表17日至18日齐聚广东珠海，在2026年粤港澳大湾区科普研修交流活动(珠海站)上，聚焦湾区科普工作谋思路、明方向。活动期间，粤港澳大湾区科技馆联盟秘书处就最新发布实施的团体标准《湾区科普研学服务规范》进行了宣贯。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751781.shtml",
-      "publishedAt": "2026-12-19T13:17:48.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751793.shtml",
-      "title": "西北唯一闽南风情灯会亮灯宁夏闽宁镇 冬日文旅持续升温",
-      "category": "综合",
-      "summary": "中新网银川12月19日电 (记者 李佩珊)12月19日晚，“中国减贫地标”宁夏银川市永宁县闽宁镇内的“看见闽宁·戏剧村落”闽宁灯会正式亮灯。作为西北地区唯一闽南风情主题灯会，本次活动以“灯火映闽宁·入戏山海情”为主题，打造出“白天看戏、夜晚观灯”的宁夏冬季特色文旅新场景。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751793.shtml",
-      "publishedAt": "2026-12-19T13:17:38.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml",
-      "title": "学术著作《两岸冠籍同宗同名聚落》在福州发布",
-      "category": "综合",
-      "summary": "中新网福州12月19日电 (叶秋云)《两岸冠籍同宗同名聚落》书籍揭幕发布仪式19日在福建福州举行。作为大陆首部全面系统研究两岸冠籍同宗同名聚落地名历史渊源的学术著作，该书为闽台历史渊源、家族迁徙和地名文化研究提供资料基础。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml",
-      "publishedAt": "2026-12-19T13:17:20.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751791.shtml",
-      "title": "破解县域资源短板 广东肇庆铺开中小学AI教育",
-      "category": "综合",
-      "summary": "中新网肇庆12月19日电 (记者 蔡敏婕)广东省肇庆市启动中小学人工智能教育全覆盖项目，计划2027年起，该市中小学全面开设人工智能通识课，构建“小学感知体验、初中理解应用、高中设计创造”的梯度培养体系，用两到三年时间推进中小学人工智能教育全覆盖。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751791.shtml",
-      "publishedAt": "2026-12-19T13:17:12.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-19/10751769.shtml",
-      "title": "中尼友谊龙舟赛和博克拉国际山地越野赛在尼泊尔举行",
-      "category": "综合",
-      "summary": "中新网尼泊尔博克拉12月19日电 (记者 崔楠)第三届中尼友谊龙舟赛和2026年尼泊尔博克拉国际山地越野赛暨第三届博克拉-昆明友城联赛19日在尼泊尔博克拉开赛，分别吸引中尼两国16支龙舟队和数百名跑者参赛。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751769.shtml",
-      "publishedAt": "2026-12-19T13:16:34.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
-      "title": "宠物也能一起飞！外国网红博主在北京解锁出行新体验",
-      "category": "综合",
-      "summary": "【全球南方Z世代看北京】宠物也能一起飞！外国网红博主在北京解锁出行新体验",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
-      "publishedAt": "2026-12-19T13:16:10.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-19/10751764.shtml",
-      "title": "西藏那曲农畜产品展销会开幕 极地好品助力牧民增收",
-      "category": "综合",
-      "summary": "图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 ",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751764.shtml",
-      "publishedAt": "2026-12-19T13:09:05.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
-      "title": "青海西宁：百余名选手角逐花样滑冰赛场",
-      "category": "综合",
-      "summary": "图为选手嘉央卓玛在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手张庭语在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手刘沛祺在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手夏婉舒在精英组青少年乙组比赛中。中新社记者 张忠苹 摄 图为选手嘉央卓玛在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手李婧戎在精英组单人滑甲组比赛",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
-      "publishedAt": "2026-12-19T13:02:41.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
-      "title": "乌鲁木齐天山国际机场年旅客吞吐量突破3000万人次",
-      "category": "综合",
-      "summary": "石榴云/新疆日报讯(记者 马伊宁报道)12月18日，乌鲁木齐天山国际机场年旅客吞吐量成功突破3000万人次。至此，乌鲁木齐天山国际机场正式跻身全国3000万级大型枢纽机场行列，成为继西安咸阳国际机场之后，西北区域又一座3000万级国际航空枢纽，标志着新疆亚欧门户复合型国际航空枢纽建设取得关键性突破。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
-      "publishedAt": "2026-12-19T13:02:19.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
-      "title": "一纸法案焊死了美国汽车产业创新的门",
-      "category": "综合",
-      "summary": "给中国汽车加了高额关税，也缓解不了美国的焦虑。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
-      "publishedAt": "2026-12-19T13:01:07.000Z",
       "tags": [
         "国内",
         "社会",
