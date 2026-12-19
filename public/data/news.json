@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T07:58:33.019Z",
-  "expiresAt": "2026-12-19T13:58:33.019Z",
+  "generatedAt": "2026-12-19T14:15:22.837Z",
+  "expiresAt": "2026-12-19T20:15:22.837Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml",
-      "title": "深圳设计博物馆正式挂牌 五展齐开呈现多元设计视野",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
+      "title": "风雪山路间，救灾物资接力向前",
       "category": "综合",
-      "summary": "中新网深圳12月19日电 (记者 索有为)深圳设计博物馆18日在深圳湾文化广场正式挂牌。作为深圳湾文化广场的核心机构，深圳设计博物馆承担设计文化研究、收藏、展览、教育与国际交流的功能，是深圳推进“设计之都”建设、开展国际设计文化交流的重要平台。",
+      "summary": "新华社兰州12月18日电(记者文静、郎兵兵、刘克英)“慢一点，再往左边挪挪！”一辆大货车刚停稳，吊车缓缓伸出长臂，一套活动板房随即腾空而起。几名工作人员赶忙上前，扶稳、调整、固定，再将板房装上等候的小货车。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml",
-      "publishedAt": "2026-12-19T07:49:21.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
+      "publishedAt": "2026-12-19T13:49:56.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +50,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751601.shtml",
-      "title": "海南织密国际医疗配套服务网 为外国人来琼就医体检提供便利",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
+      "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
       "category": "综合",
-      "summary": "中新网海口12月19日电 (记者 张茜翼)当前，越来越多的外籍人士正将海南作为就医体检的目的地。随着国家移民管理局新推6项支持海南自贸港建设的出入境政策措施落地，海南在“医疗+旅游+康养”融合赛道上再添新引擎。",
+      "summary": "央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751601.shtml",
-      "publishedAt": "2026-12-19T07:48:19.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
+      "publishedAt": "2026-12-19T13:47:38.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +68,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751596.shtml",
-      "title": "亮相APEC会议周的岭南非遗展面向公众开放",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+      "title": "战略引领，2026年中美元首互动的重要时刻",
       "category": "综合",
-      "summary": "中新网深圳12月19日电 (记者 索有为)“潮涌湾区 物茂风华——岭南非遗的传承与创新”展览在2026年亚太经合组织(APEC)领导人会议周期间备受瞩目，这场饱含岭南意趣的非遗盛宴12月19日在深圳设计博物馆面向公众开放。",
+      "summary": "新华社北京12月17日电(记者乔继红 孙浩)当地时间12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751596.shtml",
-      "publishedAt": "2026-12-19T07:46:29.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+      "publishedAt": "2026-12-19T13:34:11.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +86,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751574.shtml",
-      "title": "一习话丨“始终绷紧粮食安全这根弦”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+      "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
       "category": "综合",
-      "summary": "粮食安全始终是习近平总书记心系的“国之大者”。今年6月底，总书记专程到粮食大省山东考察夏粮收获和夏种情况，在田间地头与种粮大户、农机手等面对面交流，强调“保障粮食等重要农产品稳定供给是农业生产的重中之重”，勉励乡亲们“争取今年又是一个丰收年”。",
+      "summary": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751574.shtml",
-      "publishedAt": "2026-12-19T07:42:05.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+      "publishedAt": "2026-12-19T13:34:01.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +104,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751572.shtml",
-      "title": "习近平总书记关切事｜沃野千里产业兴",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
+      "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
       "category": "综合",
-      "summary": "强国必先强农，农强方能国强。建设农业强国，当前要抓好乡村振兴。",
+      "summary": "【本期导读】",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751572.shtml",
-      "publishedAt": "2026-12-19T07:41:45.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
+      "publishedAt": "2026-12-19T13:33:39.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,194 +122,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751568.shtml",
-      "title": "独家视频丨习近平同G20与会多国领导人友好交流",
-      "category": "综合",
-      "summary": "12月13日至16日，国家主席习近平赴美国迈阿密出席二十国集团(G20)领导人第二十一次峰会。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751568.shtml",
-      "publishedAt": "2026-12-19T07:41:25.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751567.shtml",
-      "title": "一见·“尊重”，G20迈阿密峰会上的中美互动",
-      "category": "综合",
-      "summary": "当地时间12月15日晚，习近平主席在美国迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴。这是两国元首年内第四次会晤。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751567.shtml",
-      "publishedAt": "2026-12-19T07:41:05.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-19/10751586.shtml",
-      "title": "2026年全国县域足球冠军赛开赛",
-      "category": "综合",
-      "summary": "图为开幕式现场。贵港市文化广电体育和旅游局 供图 图为开幕式现场。贵港市文化广电体育和旅游局 供图 图为12月18日晚在贵港市体育中心举行的友谊赛现场。中新网记者 黄艳梅 摄 图为12月18日晚在贵港市体育中心举行的友谊赛现场。中新网记者 黄艳梅 摄 图为12月18日晚在贵港市体育中心举行的友谊赛现场。中新网记者 黄艳梅 摄 图为12月18日晚在贵港市体育中",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751586.shtml",
-      "publishedAt": "2026-12-19T07:39:57.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
-      "title": "商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定",
-      "category": "综合",
-      "summary": "2020年12月18日，商务部发布2020年第60号公告，决定自2020年12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶征收反倾销税，税率为美国公司214.9%—222.0%，韩国公司12.5%—24.5%，欧盟公司14.7%—31.7%，实施期限为5年。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
-      "publishedAt": "2026-12-19T07:33:34.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-19/10751593.shtml",
-      "title": "130名香港青少年北京研学 感受艺术科技交融",
-      "category": "综合",
-      "summary": "中新网北京12月19日电 (记者 刘大炜)“以前是来旅游观景，此次近距离接触北京的艺术和科技发展，让我更深入了解了这座城市。”来自香港的余振强纪念中学学生潘梓暄近日接受中新网采访时说。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751593.shtml",
-      "publishedAt": "2026-12-19T07:30:14.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751592.shtml",
-      "title": "东航全球首架空地互联版国产大飞机C919飞抵澳门",
-      "category": "综合",
-      "summary": "中新网上海12月19日电 (记者 殷立勤)12月19日，中国东方航空新开国产大飞机C919“上海浦东至澳门”定期航线。首航航班MU2007由东航全球首架空地互联版国产大飞机C919执飞，这标志着国产大飞机C919飞向澳门的第一条定期客运航线正式开通，东航完成国产大飞机C919航线网络在港、澳航点的全覆盖。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751592.shtml",
-      "publishedAt": "2026-12-19T07:30:06.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751591.shtml",
-      "title": "从“慢”开端到质感“钩子” 《卿本红尘却相宜》的红果9.1从哪里来？",
-      "category": "综合",
-      "summary": "中新网北京12月19日电 (记者 高凯)天没亮，新人先从侧门出门；礼生捧着斗往门上撒谷豆；进门要跨马鞍，有人捧镜倒行引路；进中堂先虚拜，再入房行富贵礼……满堂宾客寒暄低语声，言语中，男女主的门第家底一一透露给观众——这是AI短剧《卿本红尘却相宜》开篇的第一场重头戏。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751591.shtml",
-      "publishedAt": "2026-12-19T07:28:00.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751587.shtml",
-      "title": "世界首个鲸类迁地保护区长江江豚种群繁育有成",
-      "category": "综合",
-      "summary": "中新社武汉12月19日电 (马芙蓉 孙慧)2026年天鹅洲故道长江江豚迁地保护种群普查成果发布会19日在湖北武汉举行。记者从会上获悉，本次调查确认天鹅洲故道生活有长江江豚76头，种群低年龄个体占比高，呈典型的增长型结构。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751587.shtml",
-      "publishedAt": "2026-12-19T07:26:08.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-19/10751583.shtml",
-      "title": "天地之中再起“武林风” 2000余名“武林高手”河南郑州以武会友",
-      "category": "综合",
-      "summary": "中新网郑州12月19日电(记者 张楠 赵梦阳)第十四届中国郑州国际少林武术大赛19日在河南郑州黄河科技学院开幕。来自24个国家和地区的151支代表队、2126人以武会友，同台较量。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751583.shtml",
-      "publishedAt": "2026-12-19T07:11:21.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751582.shtml",
-      "title": "国家图书馆中餐知识库上线试运行：收藏近2万种文献、5000余分钟影像",
-      "category": "综合",
-      "summary": "中新网北京12月19日电 (记者 应妮)国家图书馆中餐知识库(zhongcan.nlc.cn)18日正式上线试运行，面向社会公众免费提供文献与知识的阅览、检索、智能问答、知识图谱展示等服务。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751582.shtml",
-      "publishedAt": "2026-12-19T07:09:39.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214394.shtml",
-      "title": "游客密云水库畔观冬日“北京的海”",
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml",
+      "title": "探访智慧煤矿-陕西陕煤曹家滩矿",
       "category": "综合",
       "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214394.shtml",
-      "publishedAt": "2026-12-19T07:09:38.000Z",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml",
+      "publishedAt": "2026-12-19T13:33:31.000Z",
       "tags": [
         "国内",
         "社会",
@@ -320,14 +140,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml",
-      "title": "台青聚大江论坛：发挥所长 顺势而为",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
+      "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
       "category": "综合",
-      "summary": "中新网北京12月19日电 (金志成 李百加)大江论坛·第九届两岸青年成长创业论坛18日在北京举行。近20名台湾青年与会，就青年如何在发展中开创民生经济文化福祉作交流研讨。",
+      "summary": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘，为了我们共同的事业而不懈努力。中方提出以下几点建议：",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml",
-      "publishedAt": "2026-12-19T06:30:26.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
+      "publishedAt": "2026-12-19T13:33:03.000Z",
       "tags": [
         "国内",
         "社会",
@@ -338,14 +158,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751576.shtml",
-      "title": "海南自贸港6项出入境新政落地 口岸通关“快上加快”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751767.shtml",
+      "title": "时政纪录片丨运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实",
       "category": "综合",
-      "summary": "中新网海口12月19日电 (记者 张茜翼)一张脸，可“无感”过关；一本电子护照，可20秒内刷证出境；一份临时入境许可，让外籍船员换班从最长7个工作日变为当场办结……海南自贸港封关一年，6项出入境政策措施落地，口岸通关“快上加快”。",
+      "summary": "12月13日至16日",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751576.shtml",
-      "publishedAt": "2026-12-19T06:29:52.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751767.shtml",
+      "publishedAt": "2026-12-19T13:32:47.000Z",
       "tags": [
         "国内",
         "社会",
@@ -356,14 +176,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-19/10751573.shtml",
-      "title": "抛弃战后和平承诺，日本新版“安保三文件”为新型军国主义招魂",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
+      "title": "专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新",
       "category": "综合",
-      "summary": "日本政府12月18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。与此前版本相比，新版“安保三文件”实现了哪些实质性突破？将给亚太地区安全格局带来什么样的破坏和影响？此次修改，暴露了哪些危险因素，值得国际社会警惕与防范？",
+      "summary": "中新网北京12月19日电 (钟余)耕地是粮食生产的根基。中华全国供销合作总社农业生产资料与棉麻局副局长、中国农业生产资料流通协会秘书长程晓霖日前在会上表示，近年来，我国耕地质量保护取得明显成效，但也要清醒看到，耕地资源“紧平衡”格局没有根本改变。要破局，需要科技支撑和协同创新。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751573.shtml",
-      "publishedAt": "2026-12-19T06:19:20.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
+      "publishedAt": "2026-12-19T13:28:11.000Z",
       "tags": [
         "国内",
         "社会",
@@ -374,14 +194,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751571.shtml",
-      "title": "“晒回本账单”刷屏社交平台 临近岁末，你的游园年卡回本了吗？",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751749.shtml",
+      "title": "北京东城将探索“物业+养老” 把助餐助浴等服务嵌入街巷邻里",
       "category": "综合",
-      "summary": "临近岁末，你的游园年卡回本了吗",
+      "summary": "中新网北京12月19日电(记者 陈杭)未来五年，北京市东城区将健全“区级统揽调度、片区街道联动协同、社区多点触达”的三级网络。深化全市首个居家养老服务标准化项目建设，统一关键环节服务规范。巩固社区养老服务驿站10分钟步行可达全覆盖成效，探索“物业+养老”“家政+养老”，把助餐、助浴等服务嵌入街巷邻里。前瞻布局旅居康养，推动东城优质养老资源向环京延伸。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751571.shtml",
-      "publishedAt": "2026-12-19T06:13:07.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751749.shtml",
+      "publishedAt": "2026-12-19T13:27:09.000Z",
       "tags": [
         "国内",
         "社会",
@@ -392,14 +212,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/edu/2026/12-19/10751565.shtml",
-      "title": "从“别麻烦人”到“我需要你”：大学生如何建立友谊网",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml",
+      "title": "天津发布2026冬季文旅活动 四大系列500余项点亮冬日",
       "category": "综合",
-      "summary": "晚上11点，宿舍的床帘一拉，热闹的四人间变成一个个独立的小格子。文学系大一学生陈晓微想约一位刚认识的同学周末吃饭，字打了又删。“会不会打扰她？”她很纠结。",
+      "summary": "中新网天津12月19日电 (记者 周亚强)2026天津市冬季文旅活动发布会19日在天津举行。活动以“冬日暖阳 津味绵长”为主题，推出“冬之韵、冬之趣、冬之雪、冬之味”四大系列500余项重点活动，并发布“津夜有约”跨年系列活动。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751565.shtml",
-      "publishedAt": "2026-12-19T06:06:13.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml",
+      "publishedAt": "2026-12-19T13:24:26.000Z",
       "tags": [
         "国内",
         "社会",
@@ -410,14 +230,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751547.shtml",
-      "title": "基层宣讲形式多样 推动全会精神深入人心",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751774.shtml",
+      "title": "广西人大网络宣传 “破圈” 立法监督更接地气",
       "category": "综合",
-      "summary": "【学习贯彻党的二十届五中全会精神】基层宣讲形式多样 推动全会精神深入人心",
+      "summary": "中新网南宁12月19日电(陈秋霞 肖晴 韦丽莉)从基层卫生立法到生态环保监督，今年以来，广西人大通过网络话题宣传，把履职现场变为传播现场，让人大立法、监督工作与公众的距离更近。两项活动累计推出报道397篇(条)，全网阅读量超3.3亿次。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751547.shtml",
-      "publishedAt": "2026-12-19T05:58:02.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751774.shtml",
+      "publishedAt": "2026-12-19T13:24:14.000Z",
       "tags": [
         "国内",
         "社会",
@@ -428,14 +248,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751562.shtml",
-      "title": "八大山人迄今规模最大艺术展亮相上海",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-19/10751797.shtml",
+      "title": "直播海报：2026广州马拉松赛",
       "category": "综合",
-      "summary": "中新社上海12月19日电 (记者 王笈)作为迄今为止规模最大的八大山人艺术展，“大音希声：八大山人诞辰四百周年书画艺术大展”19日起在上海博物馆东馆对公众开放。",
+      "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751562.shtml",
-      "publishedAt": "2026-12-19T05:57:00.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751797.shtml",
+      "publishedAt": "2026-12-19T13:23:46.000Z",
       "tags": [
         "国内",
         "社会",
@@ -446,14 +266,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751561.shtml",
-      "title": "专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
+      "title": "广西柳州打工业旅游“特色牌”赋能文旅融合发展",
       "category": "综合",
-      "summary": "中新社北京12月19日电 (记者 李百加)两岸多位专家近日接受中新社采访时指出，2026年，台商台企借新质生产力发展机遇推进转型升级。两岸经贸融合呈现流量向好、增量拓展、红利释放并行的发展态势。",
+      "summary": "中新网柳州12月19日电(林馨)12月18日至19日，广西柳州市第九届文化旅游产业发展大会举行。本届大会以“工业智造让旅游体验更美好”为主题，开展文化旅游项目观摩、集中会议及文化旅游招商推介会等系列活动，展示柳州“工业+文旅”融合发展的新成果、新场景、新玩法，打造“潮玩柳州”城市品牌。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751561.shtml",
-      "publishedAt": "2026-12-19T05:56:32.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
+      "publishedAt": "2026-12-19T13:23:28.000Z",
       "tags": [
         "国内",
         "社会",
@@ -464,14 +284,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751555.shtml",
-      "title": "广西促消费提质扩容嘉年华激发冬春市场新活力",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/hr/2026/12-19/10751784.shtml",
+      "title": "广西侨联涉侨纠纷多元化解工作经验交流活动在南宁举行",
       "category": "综合",
-      "summary": "中新网南宁12月19日电 (林浩 陈沿佑)12月18日晚，2026年广西促消费提质扩容嘉年华活动在广西南宁市举行。",
+      "summary": "中新网南宁12月19日电(王以照)广西侨联12月19日介绍，17日至18日，广西2026年全区侨联系统“九五”普法启动仪式暨涉侨纠纷多元化解工作经验交流活动在南宁举办。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751555.shtml",
-      "publishedAt": "2026-12-19T05:48:40.000Z",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751784.shtml",
+      "publishedAt": "2026-12-19T13:23:22.000Z",
       "tags": [
         "国内",
         "社会",
@@ -482,14 +302,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751556.shtml",
-      "title": "四川一批存在重大事故隐患的“带病”矿山依法关闭退出",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-19/10751783.shtml",
+      "title": "AI赋能文创 穗台港澳青年共续中山精神",
       "category": "综合",
-      "summary": "中新网成都12月19日电 (记者 刘忠俊)记者19日从国家矿山安全监察局四川局(以下简称“四川局”)获悉，该局综合运用政策宣讲、法治手段、事故推动等方式，倒逼不具备安全生产条件、主观恶意违法违规的矿山关停退出。日前，结合暗查暗访、专项核查和事故调查结果，又一批存在重大事故隐患的“带病”矿山被依法处理并引导关闭退出。",
+      "summary": "中新网广州12月19日电 (记者 蔡敏婕)用像素动画和音频讲述历史的《翠亨觉醒》、把生平事迹转化为桌游的《孙中山生平作品文化棋》、可拆卸公仔和音频增强互动的《孙中山·时光转迹》音乐盒......",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751556.shtml",
-      "publishedAt": "2026-12-19T05:48:02.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751783.shtml",
+      "publishedAt": "2026-12-19T13:22:32.000Z",
       "tags": [
         "国内",
         "社会",
@@ -500,14 +320,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751557.shtml",
-      "title": "榫卯之间见匠心 “报告剧”展现广东技能人才风貌",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751788.shtml",
+      "title": "“画与时变——任伯年绘画艺术展”在辽宁大连开展",
       "category": "综合",
-      "summary": "中新网广州12月19日电 (记者 程景伟)《榫卯丹心 光耀湾区》广东高技能人才专场宣讲报告剧18日晚在广东广播电视台1600演播厅拉开帷幕，以“榫卯”为贯穿全场的叙事意象，激励广大青年走技能成才、技能报国之路。",
+      "summary": "中新网大连12月19日电 (记者 杨毅)由旅顺博物馆主办，辽宁省博物馆、沈阳故宫博物院和青岛市博物馆协办的“画与时变——任伯年绘画艺术展”19日在旅顺博物馆分馆正式开展。此次展览共展出四馆收藏珍贵书画文物56件，介绍海派巨擘任伯年传奇的人生经历和杰出的艺术成就。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751557.shtml",
-      "publishedAt": "2026-12-19T05:43:15.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751788.shtml",
+      "publishedAt": "2026-12-19T13:21:54.000Z",
       "tags": [
         "国内",
         "社会",
@@ -518,14 +338,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-19/10751554.shtml",
-      "title": "广西残特奥会在北海闭幕",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-19/10751772.shtml",
+      "title": "中国田径协会10公里精英赛将在东极抚远迎新首跑",
       "category": "综合",
-      "summary": "中新网北海12月19日电(翟李强 张广权)经过两个阶段共6天的激烈角逐，广西第十一届残疾人运动会暨第六届特殊奥林匹克运动会(以下简称：广西残特奥会)18日晚在北海市闭幕。",
+      "summary": "中新网哈尔滨12月19日电(王妮娜 胡耘翰)12月19日，2027中国田径协会10公里精英赛(佳木斯·抚远)暨第八届东极迎新跑新闻发布会在哈尔滨召开。赛事将于2027年1月1日8时30分在佳木斯抚远鸣枪，面向全国招募2000名选手。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751554.shtml",
-      "publishedAt": "2026-12-19T05:42:03.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751772.shtml",
+      "publishedAt": "2026-12-19T13:21:28.000Z",
       "tags": [
         "国内",
         "社会",
@@ -536,14 +356,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751558.shtml",
-      "title": "“潮起两岸 智慧康养”两岸智慧康养产业对接会在北京举办",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-19/10751786.shtml",
+      "title": "“天桥一号·星空间”揭幕 写字楼里将“长”出18座剧场",
       "category": "综合",
-      "summary": "中新网北京12月19日电 由海峡经济科技合作中心与北京市台办共同主办的“潮起两岸 智慧康养”两岸智慧康养产业对接会近日在北京举办。相关部门、专家学者、企业代表及台湾65名医疗康养领域业者等共约110人参会。",
+      "summary": "中新网北京12月19日电 (记者 应妮)当原创环境式音乐剧《西风》在甲戌庚剧场长风过境，位于北京市西城区天桥南大街1号的“天桥一号·星空间”17日晚正式开业。在揭幕现场，“中央戏剧学院校外实践教学基地”“北京舞蹈学院艺术实践基地”也同时揭牌。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751558.shtml",
-      "publishedAt": "2026-12-19T05:40:51.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751786.shtml",
+      "publishedAt": "2026-12-19T13:21:20.000Z",
       "tags": [
         "国内",
         "社会",
@@ -554,14 +374,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751553.shtml",
-      "title": "年产盆栽超3.8亿盆（株） 广州发布年花“藏宝图”",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-19/10751778.shtml",
+      "title": "中国香港奥林匹克学院哈尔滨冰雪研学营开营",
       "category": "综合",
-      "summary": "中新网广州12月19日电 (记者 程景伟)冬月花城，年花渐俏。“广州年花 花开万家”——广州年花营销暨花卉产销对接活动18日在广州琶洲“溯江集”拉开帷幕，2027年广州年花“藏宝图”现场正式发布。",
+      "summary": "中新网哈尔滨12月19日电 (张显峰)12月19日，哈尔滨体育学院(国家冰雪运动学院)(以下简称“哈体院”)举行中国香港奥林匹克学院哈尔滨冰雪研学营开营仪式，30名香港学子开启沉浸式冰雪研学之旅，深化龙港青年体育文化交流。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751553.shtml",
-      "publishedAt": "2026-12-19T05:40:07.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751778.shtml",
+      "publishedAt": "2026-12-19T13:20:58.000Z",
       "tags": [
         "国内",
         "社会",
@@ -572,7 +392,275 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad#0",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-19/10751781.shtml",
+      "title": "粤港澳科普机构携手推进湾区科普研学服务规范",
+      "category": "综合",
+      "summary": "中新网珠海12月19日电 (记者 王坚)来自粤港澳大湾区32家科普单位代表17日至18日齐聚广东珠海，在2026年粤港澳大湾区科普研修交流活动(珠海站)上，聚焦湾区科普工作谋思路、明方向。活动期间，粤港澳大湾区科技馆联盟秘书处就最新发布实施的团体标准《湾区科普研学服务规范》进行了宣贯。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751781.shtml",
+      "publishedAt": "2026-12-19T13:17:48.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751793.shtml",
+      "title": "西北唯一闽南风情灯会亮灯宁夏闽宁镇 冬日文旅持续升温",
+      "category": "综合",
+      "summary": "中新网银川12月19日电 (记者 李佩珊)12月19日晚，“中国减贫地标”宁夏银川市永宁县闽宁镇内的“看见闽宁·戏剧村落”闽宁灯会正式亮灯。作为西北地区唯一闽南风情主题灯会，本次活动以“灯火映闽宁·入戏山海情”为主题，打造出“白天看戏、夜晚观灯”的宁夏冬季特色文旅新场景。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751793.shtml",
+      "publishedAt": "2026-12-19T13:17:38.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml",
+      "title": "学术著作《两岸冠籍同宗同名聚落》在福州发布",
+      "category": "综合",
+      "summary": "中新网福州12月19日电 (叶秋云)《两岸冠籍同宗同名聚落》书籍揭幕发布仪式19日在福建福州举行。作为大陆首部全面系统研究两岸冠籍同宗同名聚落地名历史渊源的学术著作，该书为闽台历史渊源、家族迁徙和地名文化研究提供资料基础。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml",
+      "publishedAt": "2026-12-19T13:17:20.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751791.shtml",
+      "title": "破解县域资源短板 广东肇庆铺开中小学AI教育",
+      "category": "综合",
+      "summary": "中新网肇庆12月19日电 (记者 蔡敏婕)广东省肇庆市启动中小学人工智能教育全覆盖项目，计划2027年起，该市中小学全面开设人工智能通识课，构建“小学感知体验、初中理解应用、高中设计创造”的梯度培养体系，用两到三年时间推进中小学人工智能教育全覆盖。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751791.shtml",
+      "publishedAt": "2026-12-19T13:17:12.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-19/10751769.shtml",
+      "title": "中尼友谊龙舟赛和博克拉国际山地越野赛在尼泊尔举行",
+      "category": "综合",
+      "summary": "中新网尼泊尔博克拉12月19日电 (记者 崔楠)第三届中尼友谊龙舟赛和2026年尼泊尔博克拉国际山地越野赛暨第三届博克拉-昆明友城联赛19日在尼泊尔博克拉开赛，分别吸引中尼两国16支龙舟队和数百名跑者参赛。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751769.shtml",
+      "publishedAt": "2026-12-19T13:16:34.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
+      "title": "宠物也能一起飞！外国网红博主在北京解锁出行新体验",
+      "category": "综合",
+      "summary": "【全球南方Z世代看北京】宠物也能一起飞！外国网红博主在北京解锁出行新体验",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
+      "publishedAt": "2026-12-19T13:16:10.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-19/10751764.shtml",
+      "title": "西藏那曲农畜产品展销会开幕 极地好品助力牧民增收",
+      "category": "综合",
+      "summary": "图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 图为展销会现场。那曲市融媒体中心 供图 ",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751764.shtml",
+      "publishedAt": "2026-12-19T13:09:05.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
+      "title": "青海西宁：百余名选手角逐花样滑冰赛场",
+      "category": "综合",
+      "summary": "图为选手嘉央卓玛在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手张庭语在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手刘沛祺在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手夏婉舒在精英组青少年乙组比赛中。中新社记者 张忠苹 摄 图为选手嘉央卓玛在精英组单人滑甲组比赛中。中新社记者 张忠苹 摄 图为选手李婧戎在精英组单人滑甲组比赛",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
+      "publishedAt": "2026-12-19T13:02:41.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
+      "title": "乌鲁木齐天山国际机场年旅客吞吐量突破3000万人次",
+      "category": "综合",
+      "summary": "石榴云/新疆日报讯(记者 马伊宁报道)12月18日，乌鲁木齐天山国际机场年旅客吞吐量成功突破3000万人次。至此，乌鲁木齐天山国际机场正式跻身全国3000万级大型枢纽机场行列，成为继西安咸阳国际机场之后，西北区域又一座3000万级国际航空枢纽，标志着新疆亚欧门户复合型国际航空枢纽建设取得关键性突破。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
+      "publishedAt": "2026-12-19T13:02:19.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+      "title": "一纸法案焊死了美国汽车产业创新的门",
+      "category": "综合",
+      "summary": "给中国汽车加了高额关税，也缓解不了美国的焦虑。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+      "publishedAt": "2026-12-19T13:01:07.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/post/121048",
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "category": "科技",
+      "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/post/121048",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad#0",
+      "title": "《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉",
+      "category": "国际",
+      "summary": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T11:52:35.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad#0",
+      "title": "梁傑財紐約舉殯，數百人出席悼念",
+      "category": "国际",
+      "summary": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
+      "source": "BBC 中文",
+      "sourceId": "bbc-zh",
+      "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T09:25:34.000Z",
+      "tags": [
+        "国际",
+        "商业",
+        "科技",
+        "社会"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/prime/story/zhuanglesha-261219",
+      "title": "装了啥：少数派编辑部的年度应用",
+      "category": "科技",
+      "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "publishedAt": "2026-12-19T07:59:23.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "sspai-https://sspai.com/post/119975",
+      "title": "中国古代寺庙认神指南",
+      "category": "科技",
+      "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ... 查看全文",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "url": "https://sspai.com/post/119975",
+      "publishedAt": "2026-12-19T07:45:30.000Z",
+      "tags": [
+        "科技",
+        "效率",
+        "工具",
+        "职场",
+        "创作"
+      ],
+      "hot": false
+    },
+    {
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad#1",
       "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
       "category": "国际",
       "summary": "該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。",
@@ -589,7 +677,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad#0",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad#1",
       "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
       "category": "国际",
       "summary": "美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。",
@@ -1049,23 +1137,6 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c5m2ll9xx4rlo/trad#1",
-      "title": "Meta支付180億美元和解金後 推出首波青少年保護措施",
-      "category": "国际",
-      "summary": "Meta與美國多數州達成180億美元天價和解後，針對青少年用戶推出許多新設定，包括「停止滑動」提醒與家長掌控動態順序，並呼籲其他社交平台跟進。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/c5m2ll9xx4rlo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T06:45:47.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad#1",
       "title": "「身體在說不」：減肥針如何改變聖誕節",
       "category": "国际",
@@ -1091,60 +1162,6 @@
       "sourceId": "sspai",
       "url": "https://sspai.com/post/120090",
       "publishedAt": "2026-12-17T06:16:18.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "sspai-https://sspai.com/post/120850",
-      "title": "趁着年底，我们把几款复古周边做成了盲盒",
-      "category": "科技",
-      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ... 查看全文",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/post/120850",
-      "publishedAt": "2026-12-17T04:24:13.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "sspai-https://sspai.com/post/120537",
-      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-      "category": "科技",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/post/120537",
-      "publishedAt": "2026-12-17T03:30:39.000Z",
-      "tags": [
-        "科技",
-        "效率",
-        "工具",
-        "职场",
-        "创作"
-      ],
-      "hot": false
-    },
-    {
-      "id": "sspai-https://sspai.com/post/120876",
-      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
-      "category": "科技",
-      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "url": "https://sspai.com/post/120876",
-      "publishedAt": "2026-12-17T00:40:09.000Z",
       "tags": [
         "科技",
         "效率",
@@ -1313,7 +1330,7 @@
       "hot": false
     },
     {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#1",
+      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#4",
       "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
       "category": "国际",
       "summary": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。",
@@ -1640,23 +1657,6 @@
       "sourceId": "bbc-zh",
       "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-14T07:16:12.000Z",
-      "tags": [
-        "国际",
-        "商业",
-        "科技",
-        "社会"
-      ],
-      "hot": false
-    },
-    {
-      "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad#4",
-      "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
-      "category": "国际",
-      "summary": "特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。",
-      "source": "BBC 中文",
-      "sourceId": "bbc-zh",
-      "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T04:34:53.000Z",
       "tags": [
         "国际",
         "商业",
