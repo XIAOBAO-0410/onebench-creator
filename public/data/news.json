@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:27:08.274Z",
-  "expiresAt": "2026-12-20T18:27:08.274Z",
+  "generatedAt": "2026-12-20T18:29:11.606Z",
+  "expiresAt": "2026-12-21T00:29:11.606Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
-      "title": "（经济观察）向新而行 中国民营经济打开增长新空间",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+      "title": "甘肃会宁震区搭建完成2200套板房",
       "category": "综合",
-      "summary": "中新社北京12月20日电 (刘文文 段修健)在“十五五”开局起步的关键阶段，中国民营经济正加速向“新”而行。多位权威人士和专家学者认为，面对产业升级与消费迭代大潮，中国民营企业加速跳出传统舒适区，在科技与产业融合中不断释放创新活力，打开高质量增长的新空间。",
+      "summary": "记者从会宁“12·14”地震抗震救灾前方指挥部了解到，截至20日18时，会宁5.8级地震震区已设置79个集中安置点，搭建完成2200套板房，入住群众2608人。所建板房可以满足紧急转移人员入住。所有安置点水电暖厕到位，管理到位，物资分发到位，干部包点到位。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
-      "publishedAt": "2026-12-20T12:18:17.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+      "publishedAt": "2026-12-20T15:23:59.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +50,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752088.shtml",
-      "title": "四川成都：“溪山行旅——吴绪经艺术文献展”吸引参观者",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
       "category": "综合",
-      "summary": "12月20日，四川成都，参观者观看展出的资料图片。当日，正在成都市美术馆展出的“溪山行旅——吴绪经艺术文献展”吸引参观者观展。本次展览共展出吴绪经200余件/组作品，完整地铺陈出艺术家横跨电影美术、主题性创作、水墨创作、连环画四大领域长达六十年的求索之路。中新社记者 王磊 摄 12月20日，四川成都，参观者观看吴绪经的蜀中十二贤手稿。当日，正在成都市美术馆展",
+      "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752088.shtml",
-      "publishedAt": "2026-12-20T12:06:48.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "publishedAt": "2026-12-20T14:59:15.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +68,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752084.shtml",
-      "title": "武汉雪后天晴 市民享受冬日时光",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+      "title": "王毅会见乌兹别克斯坦外长赛义多夫",
       "category": "综合",
-      "summary": "12月20日，武汉雪后天晴。众多市民走出家门，在残留的积雪与明媚的阳光中，享受冬日户外时光。图为市民在解放公园散步游玩。中新社记者 张畅 摄 12月20日，武汉雪后天晴。众多市民走出家门，在残留的积雪与明媚的阳光中，享受冬日户外时光。图为市民在解放公园划船游玩。中新社记者 张畅 摄 12月20日，武汉雪后天晴。众多市民走出家门，在残留的积雪与明媚的阳光中，享",
+      "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752084.shtml",
-      "publishedAt": "2026-12-20T12:06:30.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+      "publishedAt": "2026-12-20T14:58:57.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +86,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752082.shtml",
-      "title": "青海西宁：赶制冰雪雕迎新年",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+      "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
       "category": "综合",
-      "summary": "12月20日，青海省西宁市北川青唐城嘉年华小镇，以“青唐城冰雪烩”为主题的冰雪雕正在加紧雕刻，冰雪雕工艺师们加班施工，保障市民新年期间可观赏精美冰雪雕刻作品。图为雪雕工艺师雕刻以雪豹主题的雪雕。中新社记者 张忠苹 摄 12月20日，青海省西宁市北川青唐城嘉年华小镇，以“青唐城冰雪烩”为主题的冰雪雕正在加紧雕刻，冰雪雕工艺师们加班施工，保障市民新年期间可观赏精",
+      "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752082.shtml",
-      "publishedAt": "2026-12-20T12:04:54.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+      "publishedAt": "2026-12-20T14:58:33.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +104,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-20/10752079.shtml",
-      "title": "“2026年中国小剧场戏曲展演”在沪启幕",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+      "title": "内地对澳门送电量突破870亿千瓦时",
       "category": "综合",
-      "summary": "中新网上海12月20日电 (记者 王笈)作为全国小剧场戏曲创新的“风向标”与“试炼场”，“2026年中国小剧场戏曲展演”20日在上海启幕，12部佳作将于“演艺大世界”区域内剧场轮番上演。",
+      "summary": "中新社广州12月20日电 (王华 沈甸)中国南方电网广东电网公司20日消息，截至目前，内地对澳门供电量累计超870亿千瓦时，今年送电量较1999年增长约29倍。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752079.shtml",
-      "publishedAt": "2026-12-20T11:59:56.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+      "publishedAt": "2026-12-20T14:55:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,14 +122,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752083.shtml",
-      "title": "江西九江加快布局人形机器人和低空制造产业",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+      "title": "澳门青年范定的甬城“球事”",
       "category": "综合",
-      "summary": "中新网南昌12月20日电 (朱莹)“九江正将人形机器人和低空制造作为重点培育的未来产业，通过产业引导基金、推进产业平台建设等方式支持企业发展。”作为第五届赣商大会专题活动之一，九江市人形机器人暨低空制造产业招商对接会20日在南昌举行，九江市委副书记、市长邓永翔在会上表示。",
+      "summary": "中新社浙江宁波12月20日电 题：澳门青年范定的甬城“球事”",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752083.shtml",
-      "publishedAt": "2026-12-20T11:59:44.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+      "publishedAt": "2026-12-20T14:54:19.000Z",
       "tags": [
         "国内",
         "社会",
@@ -140,14 +140,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
-      "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+      "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
       "category": "综合",
-      "summary": "中新网12月20日电 据伊朗媒体当地时间20日报道，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，爆炸造成人员伤亡。",
+      "summary": "中新社合肥12月20日电 (记者 赵强)全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
-      "publishedAt": "2026-12-20T11:54:32.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+      "publishedAt": "2026-12-20T13:37:54.000Z",
       "tags": [
         "国内",
         "社会",
@@ -158,14 +158,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-20/10752076.shtml",
-      "title": "2026广州马拉松落幕 冠军选手点赞广州",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+      "title": "“霾”字当选2026年马来西亚年度汉字",
       "category": "综合",
-      "summary": "中新网广州12月20日电 12月20日7时，2026广州马拉松在广州天河体育中心起跑。埃塞俄比亚选手苏法罗·沃利伊以2小时10分01秒的成绩获得男子组冠军。女子组方面，冠亚季军被朝鲜选手包揽。",
+      "summary": "中新网吉隆坡12月20日电 (记者 刘育英)2026年马来西亚年度汉字20日正式揭晓，“霾”字以24%的得票率从十大候选字中脱颖而出，成为最能代表马来西亚民众过去一年共同记忆与社会关切的年度汉字。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752076.shtml",
-      "publishedAt": "2026-12-20T11:44:51.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+      "publishedAt": "2026-12-20T13:35:50.000Z",
       "tags": [
         "国内",
         "社会",
@@ -176,14 +176,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752078.shtml",
-      "title": "新疆铁路年内货运发送量超2.5亿吨",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+      "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
       "category": "综合",
-      "summary": "中新社乌鲁木齐12月20日电 (胡嘉琛 吴奇)记者20日从新疆铁路部门获悉，今年截至12月19日，新疆铁路货运发送量超2.5亿吨，较去年提前12天达成，同比增长3.3%。其中“疆煤外运”1.03亿吨，同比增长10.9%。",
+      "summary": "中新网湘潭12月20日电 (徐志雄 向润源)由联合国教科文组织“语言文化形象大使”汪涵出资，湘潭大学教授陈山青、陈立中共同主持的“響應”计划丛书，20日在湘潭大学文学与新闻学院办学50周年高质量发展大会上首发。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752078.shtml",
-      "publishedAt": "2026-12-20T11:44:49.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+      "publishedAt": "2026-12-20T13:35:34.000Z",
       "tags": [
         "国内",
         "社会",
@@ -194,14 +194,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-20/10752075.shtml",
-      "title": "香港赛马会嘉奖中国香港队亚运获佳绩 111名奖牌得主获奖金3750万港元",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+      "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
       "category": "综合",
-      "summary": "中新社香港12月20日电 香港赛马会(简称“马会”)20日在沙田马场举行“亚运中国香港奖牌运动员赛马日”，嘉奖中国香港队在第20届亚洲运动会勇夺11金、19银、24铜，创下历届最佳成绩，并通过“赛马会优秀运动员奖励计划”向15个获奖项目的111名奖牌得主发放奖金共3750万港元。",
+      "summary": "中新网长沙12月20日电 (冯军)在长沙，厚0.089毫米的钛箔被广泛应用于折叠屏和精密电子器件；在株洲，直径仅0.15毫米的微钻用棒材是制作PCB电路板的核心材料；在怀化，高纯三氧化二锑成为光伏与半导体中不可或缺的关键材料。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752075.shtml",
-      "publishedAt": "2026-12-20T11:43:41.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+      "publishedAt": "2026-12-20T13:23:39.000Z",
       "tags": [
         "国内",
         "社会",
@@ -212,14 +212,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/aseaninfo/2026/12-20/10752071.shtml",
-      "title": "广西武鸣沃柑开市 将延伸产业链扩大出口规模",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
+      "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
       "category": "综合",
-      "summary": "中新网南宁12月20日电(林浩 熊莉)12月20日，广西南宁市武鸣区区长林博亮表示，作为“中国沃柑之乡”，武鸣将抢抓中国—东盟自贸区3.0版落地生效机遇，借助平陆运河通江达海、南宁市(武鸣)特色水果出口一站式服务中心启用的有利条件，持续延伸武鸣沃柑产业链，扩大出口规模。",
+      "summary": "中新网杭州12月20日电(王逸飞 丁鹏 郏丽霞)20日，雨雪和大风降温天气继续影响浙江。据浙江海事部门消息，截至当日18时，浙江有56条水上客运航线因大风停航，141个涉水工程停工。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-20/10752071.shtml",
-      "publishedAt": "2026-12-20T11:43:19.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
+      "publishedAt": "2026-12-20T13:18:29.000Z",
       "tags": [
         "国内",
         "社会",
@@ -230,14 +230,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752073.shtml",
-      "title": "西宁市民感受“巴桑曼玛”藏医药文化",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
+      "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
       "category": "综合",
-      "summary": "图为市民在藏医义诊区进行健康咨询后，根据医生开的方子免费领药。中新社记者 马铭言 摄 图为市民品尝藏医养生药膳。中新社记者 马铭言 摄 图为市民体验藏医药尤阙疗法。中新社记者 马铭言 摄 图为市民在藏医义诊区进行健康咨询后，根据医生开的方子免费领药。中新社记者 马铭言 摄 图为市民了解藏医药。中新社记者 马铭言 摄 图为市民了解巴桑曼玛丸。中新社记者 马铭言",
+      "summary": "大会开幕式现场。大会主办方供图 中新网绍兴12月20日电(记者 王逸飞)20日，聚焦集成电路产业创新发展的第二届长三角产业创新发展大会在绍兴开幕。中国科学院院士、浙江大学温州研究院院长叶志镇作主旨演讲时表示，依托上游校企集聚、下游制造密集、校企同域协同迭代等优势，当前长三角半导体产业集群已经形成“一超多强”格局。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752073.shtml",
-      "publishedAt": "2026-12-20T11:42:19.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
+      "publishedAt": "2026-12-20T13:17:57.000Z",
       "tags": [
         "国内",
         "社会",
@@ -248,14 +248,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752077.shtml",
-      "title": "我国首列锂电池通用集装箱专列开行",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
+      "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
       "category": "综合",
-      "summary": "记者从国铁南昌局了解到，今天(12月20日)，一列装载20个锂电池通用集装箱的专列，从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线，随后将经海运发往德国。这是全国首列采用通用集装箱装运锂电池的专列。",
+      "summary": "中新社西宁12月20日电 (记者 孙睿)中山大学80厘米红外望远镜科研团队20日向中新社记者表示，位于青海冷湖赛什腾山的中山大学80厘米红外望远镜，12月18日收到中法天文卫星发来的伽马暴GRB261218D警报后，15秒内开始获取近红外数据；12月16日，它收到中国天关卫星EP261216a警报后约20秒开始观测。团队分别在近红外J、K波段捕捉到两次伽马暴",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752077.shtml",
-      "publishedAt": "2026-12-20T11:41:49.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
+      "publishedAt": "2026-12-20T13:14:21.000Z",
       "tags": [
         "国内",
         "社会",
@@ -266,14 +266,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752068.shtml",
-      "title": "广西大明山高海拔区域形成冰凌雾凇景观",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+      "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
       "category": "综合",
-      "summary": "图为大明山的冰凌雾凇景观。大明山景区 供图 图为大明山的冰凌雾凇景观。大明山景区 供图 图为大明山的冰凌雾凇景观。大明山景区 供图 图为大明山的冰凌雾凇景观。大明山景区 供图",
+      "summary": "中新网巴黎12月20日电 由欧洲艺术家协会主办的第八届Dream The World国际儿童艺术展18日至19日在法国巴黎卢浮宫卡鲁塞尔厅举行。据主办方介绍，本届展览展出400余幅艺术作品，80余组家庭参与现场演出及艺术共创环节。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752068.shtml",
-      "publishedAt": "2026-12-20T11:41:29.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+      "publishedAt": "2026-12-20T13:12:33.000Z",
       "tags": [
         "国内",
         "社会",
@@ -284,14 +284,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752067.shtml",
-      "title": "广西桂林多地道路结冰 公路部门向冰而行抢险保通",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
+      "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
       "category": "综合",
-      "summary": "图为省道301线隘门界隧道结冰路段。吕基鹏 摄 图为全州公路养护中心在省道301线全州县天湖湿地公园段融冰除雪作业。文运来 摄 图为全州公路养护中心在省道501线桂林市全州县东山瑶族乡上塘村至白宝乡段融冰除雪作业。周建军 摄 图为公路部门在省道301线梅溪镇闫家坪村至正源冲路段开展除冰作业。粟厚坤 摄 经过清雪除冰工作，省道301线金山村雪景饭店至白石界隧道",
+      "summary": "中新网北京12月20日电 (艾诺一 刘凯)12月18日，北京铁路公安处北京西站派出所民警刘宇隆收到了一封特殊的感谢信：“是您的善良和伟大再次给予我儿子新的生命，让我们一家人有了希望。”",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752067.shtml",
-      "publishedAt": "2026-12-20T11:40:43.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
+      "publishedAt": "2026-12-20T13:12:01.000Z",
       "tags": [
         "国内",
         "社会",
@@ -302,14 +302,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752065.shtml",
-      "title": "湖北神农架：毛冠鹿坠桥受伤 多方联动救助",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
+      "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
       "category": "综合",
-      "summary": "中新网湖北神农架12月20日电 (田梦 柳敬军)一只国家二级重点保护野生动物毛冠鹿20日在湖北省神农架林区坠桥受伤。经观鸟爱好者、公安民警、林场职工接力救助，这只毛冠鹿被转移至安全地带并接受初步处置。",
+      "summary": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752065.shtml",
-      "publishedAt": "2026-12-20T11:36:49.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
+      "publishedAt": "2026-12-20T13:10:18.000Z",
       "tags": [
         "国内",
         "社会",
@@ -320,14 +320,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752064.shtml",
-      "title": "多国嘉宾在沪体验AI“黑科技” 期待携手共享发展红利",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752111.shtml",
+      "title": "广西三江：雪后初霁风光美",
       "category": "综合",
-      "summary": "中新社上海12月20日电 (记者 许婧 康玉湛)“我们希望在自己的国家也能有一个这样的创新中心。”20日在上海“模速空间”一楼的黑科技体验区，坦桑尼亚通信和信息技术部部长本吉·马扎纳·伊萨(Beng’i Mazana Issa)体验无弦吉他后感叹“太棒了！太先进了！”",
+      "summary": "图为当地雾凇景观。龚普康 摄 图为当地雾凇景观。龚普康 摄 图为当地雾凇景观。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为当地雪景。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为当地雾凇景观。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752064.shtml",
-      "publishedAt": "2026-12-20T11:36:07.000Z",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752111.shtml",
+      "publishedAt": "2026-12-20T13:10:08.000Z",
       "tags": [
         "国内",
         "社会",
@@ -338,14 +338,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214484.shtml",
-      "title": "江西庐山雪后放晴云海翻涌 漫山银装素裹壮美如画",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml",
+      "title": "飞虎队昆明空战大捷85周年 中美民间人士共话友谊赓续",
       "category": "综合",
-      "summary": "图为庐山牯岭镇白雪皑皑，在云海中若隐若现，宛若冰雪童话世界。程鹏 摄 图为庐山雪后放晴，漫山银装素裹，云海漫卷，雾凇缀满枝桠，南国冬日壮美风光跃然入画。程鹏 摄 图为庐山雪后放晴，漫山银装素裹，云海漫卷，雾凇缀满枝桠，南国冬日壮美风光跃然入画。程鹏 摄 图为雪后的庐山芦林湖，雾凇缀满枝桠，南国冬日壮美风光跃然入画。程鹏 摄 图为游人在庐山含鄱口欣赏日出云海雪",
+      "summary": "中新网昆明12月20日电 (罗婕)20日，云南省飞虎队研究会在昆明市举办纪念飞虎队昆明空战大捷85周年活动，中美民间友好人士、云南省文史专家、抗战老兵及后人等共聚一堂，重温飞虎队浴血援华的历史，共话历史记忆的传承与民间友谊的赓续。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214484.shtml",
-      "publishedAt": "2026-12-20T11:26:41.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml",
+      "publishedAt": "2026-12-20T13:07:56.000Z",
       "tags": [
         "国内",
         "社会",
@@ -356,14 +356,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752058.shtml",
-      "title": "第二届长三角产业创新发展大会启幕 协同共创“芯”未来",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
+      "title": "聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办",
       "category": "综合",
-      "summary": "中新网绍兴12月20日电(项菁)国之重器，“芯”火正燃。12月20日，第二届长三角产业创新发展大会在浙江绍兴启幕。大会以“芯动长三角·聚势向未来”为主题，来自产业界、科技界、金融界及政府部门的代表齐聚一堂，围绕集成电路创新发展、区域协同、产融对接展开深入研讨，旨在为集成电路产业高质量发展搭建交流合作平台，推动产业链上下游协同，共拓长三角“芯”未来。",
+      "summary": "中新网北京12月20日电 (记者 高凯)由清华大学美术学院、清华大学艺术博物馆、文物出版社主办的“文化遗产数智创新研讨会”日前在清华大学艺术博物馆举办。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752058.shtml",
-      "publishedAt": "2026-12-20T11:23:16.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
+      "publishedAt": "2026-12-20T13:04:54.000Z",
       "tags": [
         "国内",
         "社会",
@@ -374,14 +374,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752047.shtml",
-      "title": "第三届青海·巴桑曼玛文化体验日在西宁举行",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
+      "title": "南海救助局救起8名遇险渔民",
       "category": "综合",
-      "summary": "中新网西宁12月20日电 (记者 孙睿)12月20日，第三届青海·巴桑曼玛文化体验日在西宁市城东区举行。",
+      "summary": "中新网广州12月20日电(郭军 康乐)12月20日凌晨，交通运输部南海救助局空中救助力量紧急出动，在珠海市高栏港以南约20海里的海域执行夜间救助任务，救助进水失电渔船上的8名遇险渔民。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752047.shtml",
-      "publishedAt": "2026-12-20T11:23:02.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
+      "publishedAt": "2026-12-20T13:00:34.000Z",
       "tags": [
         "国内",
         "社会",
@@ -392,14 +392,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-20/10752061.shtml",
-      "title": "多国皮划艇选手逐浪怒江竞逐巅峰",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+      "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
       "category": "综合",
-      "summary": "12月20日，2026中国怒江皮划艇野水国际公开赛老虎跳挑战赛在云南省怒江傈僳族自治州泸水市举行。老虎跳挑战赛是本届赛事中最具挑战性和观赏性的赛段之一，也是最能考验选手个人竞技水平。赛段全长约200米，江心巨石密布，水流湍急。运动员需连续通过两个高落差的激流险滩，并应对沿途漩涡和暗石，极具挑战性。本场挑战赛共有15名选手参赛，来自西班牙、俄罗斯、新加坡、斯洛",
+      "summary": "中新社北京12月20日电 (记者 陈溯)中央财办分管日常工作的副主任、中央农办主任韩文秀表示，扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752061.shtml",
-      "publishedAt": "2026-12-20T11:22:50.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+      "publishedAt": "2026-12-20T13:00:30.000Z",
       "tags": [
         "国内",
         "社会",
@@ -410,14 +410,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752063.shtml",
-      "title": "云南西双版纳中老边境今年出入境人员突破300万人次",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+      "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
       "category": "综合",
-      "summary": "中新网云南西双版纳12月20日电 (黄远飞 卫海林)冬日的边境小城云南磨憨，最高气温仍有28℃。磨憨公路口岸货运通道，跨境货车有序排队，不远处的磨憨铁路口岸站台上，乘坐国际旅客列车刚刚抵达的来自世界各地的入境旅客络绎不绝，边检民警穿梭其间，仔细核验证件、开展车体检查、引导快捷通关。",
+      "summary": "中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752063.shtml",
-      "publishedAt": "2026-12-20T11:21:10.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+      "publishedAt": "2026-12-20T12:58:44.000Z",
       "tags": [
         "国内",
         "社会",
@@ -428,14 +428,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml",
-      "title": "美媒：美情报评估称伊朗可能策划袭击华盛顿高级官员",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
+      "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
       "category": "综合",
-      "summary": "中新网12月20日电 据美国有线电视新闻网(CNN)当地时间19日报道，多份情报显示，伊朗可能正在制定计划，考虑使用化学武器、生物武器甚至“脏弹”袭击华盛顿特区的高级官员。",
+      "summary": "总台《财经调查》栏目接到群众反映，在个别地区的二手农机市场，一些不法商家通过借户申领、虚购报补、违规倒卖等行为，套取国家的惠农补贴资金。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml",
-      "publishedAt": "2026-12-20T11:16:03.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
+      "publishedAt": "2026-12-20T12:45:37.000Z",
       "tags": [
         "国内",
         "社会",
@@ -446,14 +446,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dxw/2026/12-20/10752059.shtml",
-      "title": "东西问丨德国汉学家顾彬：要增进理解，先要愿意倾听",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
+      "title": "“95后”扎堆奔赴深圳背后：年轻人算清了三笔账",
       "category": "综合",
-      "summary": "中新社记者 马秀秀",
+      "summary": "年轻人正在扎堆涌向深圳。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dxw/2026/12-20/10752059.shtml",
-      "publishedAt": "2026-12-20T11:11:47.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
+      "publishedAt": "2026-12-20T12:42:07.000Z",
       "tags": [
         "国内",
         "社会",
@@ -464,14 +464,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752060.shtml",
-      "title": "冷到超级加“被”！0℃线直抵南岭，好在之后气温回升",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
+      "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
       "category": "综合",
-      "summary": "新的一周即将到来，来给你划天气重点↓↓",
+      "summary": "中新网西安12月20日电 (记者 阿琳娜)由陕西实验话剧院、陕西省图书馆、西安市群众艺术馆、渭南市文化艺术中心联合主办的“与人民同行”2026年文艺志愿服务成果展演20日在西安举行。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752060.shtml",
-      "publishedAt": "2026-12-20T11:02:14.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
+      "publishedAt": "2026-12-20T12:39:52.000Z",
       "tags": [
         "国内",
         "社会",
@@ -482,14 +482,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-20/10752051.shtml",
-      "title": "世界技能大赛深港澳选手在“职教新深代”开讲成才故事",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
+      "title": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行",
       "category": "综合",
-      "summary": "中新网深圳12月20日电(记者 索有为)以技能之声讲奋斗故事，用职教匠心助产业发展。第三期“职教新深代”活动19日在深圳书城中心城开讲。本期以第48届世界技能大赛(以下简称“世赛”)深港澳优秀选手代表专场为主题，3名选手代表讲述从兴趣出发、逐梦世界领奖台的成长成才经历。",
+      "summary": "中新网天津12月20日电 (记者 江莹)第三届京津冀东盟学生“我与中国”中文故事短视频总展演19日在天津师范大学举行。活动以“情系山海 共向未来”为主题，以短视频为载体，推动中国与东盟青年互学互鉴、友好交往。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752051.shtml",
-      "publishedAt": "2026-12-20T10:57:52.000Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
+      "publishedAt": "2026-12-20T12:38:40.000Z",
       "tags": [
         "国内",
         "社会",
@@ -500,14 +500,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-20/10752056.shtml",
-      "title": "3.6万人竞逐南宁马拉松赛 非洲选手包揽冠军",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml",
+      "title": "2026年第三届江布拉克冰原雪地徒步大赛举办",
       "category": "综合",
-      "summary": "中新社南宁12月20日电 (黄艳梅 梁雨诗)2026南宁马拉松20日鸣枪开赛。今年恰逢南宁马拉松创办二十周年，赛事吸引国内外3.6万名跑者参赛，最终来自非洲肯尼亚和埃塞俄比亚的选手包揽马拉松项目男子组、女子组前三名。",
+      "summary": "中新网新疆奇台12月20日电 (记者 孙亭文)12月20日，2026年第三届江布拉克冰原雪地徒步大赛在国家5A级旅游景区江布拉克举行，约800名全国各地徒步运动爱好者在新疆奇台县体验冰雪运动魅力。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752056.shtml",
-      "publishedAt": "2026-12-20T10:57:02.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml",
+      "publishedAt": "2026-12-20T12:38:14.000Z",
       "tags": [
         "国内",
         "社会",
@@ -518,14 +518,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
-      "title": "6G工业场景技术试验在湖北武汉启动",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
+      "title": "香港师生走读西安 沉浸式感受秦文明魅力",
       "category": "综合",
-      "summary": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
+      "summary": "中新网西安12月20日电 题：香港师生走读西安 沉浸式感受秦文明魅力",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
-      "publishedAt": "2026-12-20T10:56:28.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
+      "publishedAt": "2026-12-20T12:38:14.000Z",
       "tags": [
         "国内",
         "社会",
@@ -536,14 +536,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-20/10752055.shtml",
-      "title": "竹内亮将“再会黄河”：把真实中国“分享”给日本观众",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-20/10752097.shtml",
+      "title": "聚焦生命健康前沿领域 良渚生命科技会议推动创新转化",
       "category": "综合",
-      "summary": "中新社广州12月20日电 (记者 程景伟)日本纪录片导演竹内亮已着手谋划新的创作——将目光投向中国黄河，计划于2027年拍摄纪录片《再会长江》的姊妹篇《再会黄河》。",
+      "summary": "中新网杭州12月20日电(张煜欢)2026良渚生命科技会议暨第四届博士生amp;博士后创新创业大赛决赛19日至20日在杭州未来科技城举行。大会由良渚实验室主办，以“联动世界，成就青年，创造未来”为主题，首次将学术会议与双创大赛合在一起举办，两天累计参与超千人次。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752055.shtml",
-      "publishedAt": "2026-12-20T10:53:20.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752097.shtml",
+      "publishedAt": "2026-12-20T12:35:04.000Z",
       "tags": [
         "国内",
         "社会",
@@ -554,14 +554,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
-      "title": "中国经济体制改革研究会会长郭兰峰：国企应成为科技创新的组织者",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml",
+      "title": "【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展",
       "category": "综合",
-      "summary": "中新社北京12月20日电 (陶思阅)“当前以人工智能(AI)为重要引擎的科技革命和产业变革加速演进，应及时调整优化国有资本布局，同时要使国企成为科技创新的组织者。”中国经济体制改革研究会会长郭兰峰20日在北京说。",
+      "summary": "【本期导读】",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
-      "publishedAt": "2026-12-20T10:52:42.000Z",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml",
+      "publishedAt": "2026-12-20T12:34:36.000Z",
       "tags": [
         "国内",
         "社会",
