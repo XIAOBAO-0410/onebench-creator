@@ -5,6 +5,55 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143390",
+      "title": "【前方视野】守护蓝色星球：2026年联合国“地球卫士”的故事",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143390",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143397",
+      "title": "人权高专：不能让人工智能决定我们孩子的未来",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143397",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143396",
+      "title": "联合国维和事务主管：联黎部队明年逐步撤离 未来多边支持安排尚未确定",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143396",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143395",
+      "title": "安理会建议任命凯瑟琳·波拉德为联合国代理秘书长",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143395",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143394",
+      "title": "货币基金组织：债务攀升持续推高长期利率",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143394",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143393",
+      "title": "国际海事组织谴责针对商船袭击 推进无人船舶安全规则制定",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143393",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143392",
+      "title": "谭德塞呼吁刚果（金）东部停火遏制埃博拉疫情",
+      "meta": "联合国新闻 · 2026/12/21",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143392",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143391",
       "title": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
       "meta": "联合国新闻 · 2026/12/21",
@@ -164,57 +213,8 @@
       "meta": "联合国新闻 · 2026/12/15",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143363",
       "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143365",
-      "title": "38个捐助方承诺为联合国中央应急基金2027年提供2.75亿美元",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143365",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143364",
-      "title": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143364",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143362",
-      "title": "全球互联网论坛在内罗毕召开，联合国呼吁建立包容性的人工智能治理机制",
-      "meta": "联合国新闻 · 2026/12/15",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143362",
-      "publishedAt": "2026-12-15T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143353",
-      "title": "【专题报道】深度伪造：眼见不再为实，谁来守护真相？",
-      "meta": "联合国新闻 · 2026/12/14",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143353",
-      "publishedAt": "2026-12-14T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143359",
-      "title": "儿基会：拉美和加勒比地区儿童凶杀率是全球平均水平的3倍多",
-      "meta": "联合国新闻 · 2026/12/14",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143359",
-      "publishedAt": "2026-12-14T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143358",
-      "title": "联大向即将离任的秘书长古特雷斯致敬：肯定其十年来对联合国的贡献",
-      "meta": "联合国新闻 · 2026/12/14",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143358",
-      "publishedAt": "2026-12-14T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143357",
-      "title": "禁化武组织向安理会通报：叙利亚又发现两枚疑似化学炸弹",
-      "meta": "联合国新闻 · 2026/12/14",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143357",
-      "publishedAt": "2026-12-14T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-21T23:03:27.887Z",
+  "updatedAt": "2026-12-22T06:47:32.657Z",
   "provider": "OneBench 公共资讯快照"
 }
