@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:15:29.887Z",
-  "expiresAt": "2026-12-26T19:15:29.887Z",
+  "generatedAt": "2026-12-26T18:54:10.906Z",
+  "expiresAt": "2026-12-27T00:54:10.906Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -31,6 +31,258 @@
     }
   ],
   "items": [
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
+      "title": "年底敬自己",
+      "category": "综合",
+      "summary": "中新网12月27日电 2026年即将结束，敬认真走过这一年的自己。敬奔波日常，敬情绪起伏，也敬藏在烟火里的细碎欢喜。接纳所有不期而遇，来年继续从容向前。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
+      "publishedAt": "2026-12-26T16:07:30.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
+      "title": "2026热梗考试你能过第二关吗",
+      "category": "综合",
+      "summary": "中新网12月27日电 网络瞬息万变，热梗留存瞬间。这一年，从萝卜纸巾猫到不烧心，从爱你老己到闪身步，上网冲浪人集合，看看你能猜出几个！",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
+      "publishedAt": "2026-12-26T16:00:06.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
+      "title": "CBA常规赛：山西队终结青岛队四连胜",
+      "category": "综合",
+      "summary": "中新社太原12月26日电 (记者 胡健)12月26日晚，在山西太原进行的2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮比赛中，山西汾酒队在主场以105比95战胜青岛崂山啤酒队，收获两连胜的同时终结对手四连胜。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
+      "publishedAt": "2026-12-26T15:14:39.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
+      "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "category": "综合",
+      "summary": "记者26日从安徽省铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
+      "publishedAt": "2026-12-26T15:12:17.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
+      "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+      "category": "综合",
+      "summary": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
+      "publishedAt": "2026-12-26T14:35:58.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
+      "title": "仓颉输入法发明人朱邦复离世 享年89岁",
+      "category": "综合",
+      "summary": "中新社台北12月26日电 综合台湾媒体26日报道，仓颉输入法发明人朱邦复25日凌晨离世，享年89岁。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
+      "publishedAt": "2026-12-26T14:34:10.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
+      "title": "期待金砖“中国年”好戏连台",
+      "category": "综合",
+      "summary": "近日，印度已正式将金砖国家轮值主席国席位移交中国。“大金砖”将在2027年中国接任之年开启第三个“金色十年”。外界普遍认为，中国担任金砖东道主，金砖合作注定将迎来务实与创新齐头并进的一年。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
+      "publishedAt": "2026-12-26T14:03:10.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
+      "title": "海外博主看中国｜中国农业无人机还能这么用？",
+      "category": "综合",
+      "summary": "近日，一位美国的海外博主(Eastern Core)关注到，中国农业无人机展现出了不一样的“本领”：它们不仅能喷洒农药，还能为果园授粉、投放害虫天敌，甚至帮助农民运输水果。从田间地头到高山果园，农业无人机正在解锁更多应用场景，为中国农业生产提供新的助力。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
+      "publishedAt": "2026-12-26T13:58:10.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
+      "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
+      "category": "综合",
+      "summary": "日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
+      "publishedAt": "2026-12-26T13:51:32.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
+      "title": "世界发展越快，越需长远眼光",
+      "category": "综合",
+      "summary": "七十多年来，中国通过一个个接续推进的五年规划，为国家发展擘画蓝图。如今，这一长期坚持的发展实践正引起西方国家领导人的关注。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
+      "publishedAt": "2026-12-26T13:43:17.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-26/10755409.shtml",
+      "title": "【好评中国】超3亿人次以旧换新，从百姓生活的“含新量”看经济的“含金量”",
+      "category": "综合",
+      "summary": "岁末年终，翻一翻自家的消费账本，或许就能发现这一年日子里的新变化。换一台节能空调，添一件智能厨电，开上一辆新能源汽车……千家万户的换新账本，汇成了一份亮眼的中国经济成绩单。2026年以来，消费品以旧换新带动相关商品销售超2.4万亿元，惠及超3亿人次。从一家一户生活品质的提升中，我们看到了中国经济向新发展的澎湃动能。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755409.shtml",
+      "publishedAt": "2026-12-26T13:37:51.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml",
+      "title": "好评中国丨数瞰新发展：三组数字读懂一个流动的中国",
+      "category": "综合",
+      "summary": "12月21日，今年第2000亿件快件从杭州一家工厂发出，由顺丰承运，去往内蒙古。就在这几天，交通运输部、国家邮政局、中国物品编码中心接连公布三组数字：2026年全年交通固定资产投资预计3.4万亿元；快递年业务量首次突破2000亿件；消费品品种累计超过2.6亿款。通道、包裹、货架，连起来是一条流动的链子。链子有多长，数字里写着；那头有没有人，数字里没写。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml",
+      "publishedAt": "2026-12-26T13:32:46.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
+      "title": "中国成功发射遥感五十六号04-09星",
+      "category": "综合",
+      "summary": "中新社北京12月26日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月26日19时40分，中国在酒泉卫星发射中心使用长征四号乙运载火箭，将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
+      "publishedAt": "2026-12-26T13:29:24.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
+      "title": "全国大众冰雪季主会场首次在广东启动",
+      "category": "综合",
+      "summary": "中新社深圳12月26日电 (记者 索有为)以“冰雪耀湾区 一起向未来”为主题的第十三届全国大众冰雪季主会场启动仪式26日在深圳市前海冰雪世界举行，这是全国大众冰雪季主会场首次在广东启动。",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
+      "publishedAt": "2026-12-26T13:25:48.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
     {
       "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
       "title": "英媒：全球舆论朝对中国有利方向转变",
@@ -310,258 +562,6 @@
       "sourceId": "chinanews-scroll",
       "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755383.shtml",
       "publishedAt": "2026-12-26T12:55:34.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml",
-      "title": "前三季度广东完成城市更新项目投资3256亿元",
-      "category": "综合",
-      "summary": "中新网广州12月26日电 (记者 郭军)2026广东城市更新高质量发展大会暨观摩交流活动25日在广州召开。记者从会上获悉，今年前三季度，广东省推进城市更新项目3789个，完成投资3256亿元。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml",
-      "publishedAt": "2026-12-26T12:55:20.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/tp/2026/12-26/10755370.shtml",
-      "title": "“东方既白——纪念李可染诞辰120周年艺术研究展”在成都市美术馆启幕",
-      "category": "综合",
-      "summary": "12月26日，四川成都，参观者观看李可染书法作品《卜算子·咏梅》。中新社记者 王磊 摄 12月26日，四川成都，参观者观看展出的李可染作品。中新社记者 王磊 摄 12月26日，四川成都，参观者观看李可染作品《黄山烟霞》。中新社记者 王磊 摄 12月26日，四川成都，参观者观看展出的李可染作品。中新社记者 王磊 摄 12月26日，四川成都，参观者观看李可染作品",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755370.shtml",
-      "publishedAt": "2026-12-26T12:54:50.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-26/10755389.shtml",
-      "title": "湖北启动冰雪运动消费季 点燃冬日文旅消费热",
-      "category": "综合",
-      "summary": "中新网宜昌12月26日电 (乔长姣 覃怡 董晓斌)2026湖北“与冬共舞”冰雪运动消费季暨南国冰雪季“冰火之旅”宜昌市第四届大众冰雪季26日在湖北兴山启动，近千名选手、游客踏雪而至，体验冰上运动的乐趣。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755389.shtml",
-      "publishedAt": "2026-12-26T12:54:46.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755393.shtml",
-      "title": "佳节临近推动年宵花市场消费升温 企业赶制“国风”花卉出海订单忙",
-      "category": "综合",
-      "summary": "央视网消息：元旦、春节临近，年宵花迎来销售旺季。江苏各地花卉基地运用智能管控、组培技术精准调控花期，保障花卉按时上市。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755393.shtml",
-      "publishedAt": "2026-12-26T12:54:24.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-26/10755390.shtml",
-      "title": "粤港澳三地童声齐聚广州讲气象",
-      "category": "综合",
-      "summary": "中新网广州12月26日电 (记者 王坚)以“测今日气象 护明日家园”为主题的2026年粤港澳“气象小主播”大赛半决赛(简称“大赛”)26日在位于广州市黄埔区的世界气象中心(北京)粤港澳大湾区分中心举办。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-26/10755390.shtml",
-      "publishedAt": "2026-12-26T12:52:12.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755387.shtml",
-      "title": "子弹库战国帛书保护研究进入三卷统筹、整体推进的新阶段",
-      "category": "综合",
-      "summary": "中新网北京12月26日电 (记者 应妮)从海外回归的子弹库战国帛书第一、二、三卷均已进入湖南省博物馆。该馆馆长段晓明在26日的发布会上透露，子弹库帛书第一卷的回归，标志着帛书保护研究进入三卷统筹、整体推进的新阶段。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755387.shtml",
-      "publishedAt": "2026-12-26T12:49:00.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-26/10755384.shtml",
-      "title": "广西学子比拼汉字听写 在笔画间品味汉字意蕴",
-      "category": "综合",
-      "summary": "中新网南宁12月26日电(黄艳梅 杨彩虹)2026年广西汉字听写大赛总决赛近日在南宁举行，来自广西14个设区市的学生代表队同台竞技，品味汉字意蕴与书写魅力。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755384.shtml",
-      "publishedAt": "2026-12-26T12:48:30.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-26/10755379.shtml",
-      "title": "辛生书屋的故事让北京读者与海岛“寻光相遇”",
-      "category": "综合",
-      "summary": "中新网北京12月26日电 (记者 应妮)海口渔村的风，吹进了北京的书店。《寻光而至——辛生书屋的故事》北京读者见面会日前在京举行，随之而来的除了一本新书，还有海岛落日、书屋日常，以及那些被善意接住的人生片段。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755379.shtml",
-      "publishedAt": "2026-12-26T12:48:00.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214947.shtml",
-      "title": "中国成功发射遥感五十六号04-09星",
-      "category": "综合",
-      "summary": "",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214947.shtml",
-      "publishedAt": "2026-12-26T12:46:14.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/dxw/2026/12-26/10755382.shtml",
-      "title": "东西问丨高文勇：巴西东北部走近中国，何以是“文明的重逢”？",
-      "category": "综合",
-      "summary": "中新社记者 林春茵",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/dxw/2026/12-26/10755382.shtml",
-      "publishedAt": "2026-12-26T12:45:05.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml",
-      "title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭",
-      "category": "综合",
-      "summary": "中新网12月26日电 据俄罗斯卫星通讯社26日报道，俄罗斯国防部表示，俄空天军从普列谢茨克航天发射场成功发射一枚“联盟-2.1b”运载火箭。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml",
-      "publishedAt": "2026-12-26T12:43:31.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-26/10755372.shtml",
-      "title": "微视频｜步履不停 民生为要",
-      "category": "综合",
-      "summary": "中国式现代化，民生为大。2026年，习近平总书记深入多地考察调研，始终关注民生冷暖。一句句暖心问候、一份份谆谆嘱托，定格下总书记对百姓的真挚情谊，彰显人民领袖深厚的为民情怀。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755372.shtml",
-      "publishedAt": "2026-12-26T12:39:31.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755367.shtml",
-      "title": "2026湖北省二手商品寻宝活动在襄阳举行",
-      "category": "综合",
-      "summary": "中新网襄阳12月26日电 (张倩龙 秦晓溦 刘胜兰)“江湖寻宝·好物共享”2026湖北省二手商品寻宝活动26日在湖北襄阳举行，搭建湖北省二手商品展示交易、流通服务和消费体验平台，推动二手商品流通规范化、品牌化、场景化，以文商旅融合方式激发消费活力。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755367.shtml",
-      "publishedAt": "2026-12-26T12:38:09.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
-      "title": "国家创业投资引导基金京津冀基金在津签约 6只子基金落地总规模49亿元",
-      "category": "综合",
-      "summary": "中新网天津12月26日电 (孙翼飞)国家创业投资引导基金京津冀基金天津专场签约暨科创对接活动26日在天开高教科创园举行，约200位嘉宾参会。活动现场，京津冀基金与天津子基金管理机构签约，中金资本联合泰达科投、朝希资本、中信建投资本、中信私募等机构签约落地子基金。",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
-      "publishedAt": "2026-12-26T12:37:33.000Z",
       "tags": [
         "国内",
         "社会",
