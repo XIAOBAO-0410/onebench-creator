@@ -5,6 +5,27 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2027/01/1143444",
+      "title": "美以重启对伊朗军事打击 人权高专对局势升级深表痛惜",
+      "meta": "联合国新闻 · 2027/1/2",
+      "url": "https://news.un.org/feed/view/zh/story/2027/01/1143444",
+      "publishedAt": "2027-01-02T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2027/01/1143443",
+      "title": "代理秘书长欢迎刚果（金）政府与反政府武装联盟达成“人道主义暂停”协议",
+      "meta": "联合国新闻 · 2027/1/1",
+      "url": "https://news.un.org/feed/view/zh/story/2027/01/1143443",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2027/01/1143442",
+      "title": "代理秘书长就任首日任命盖伊·赖德为办公厅主任",
+      "meta": "联合国新闻 · 2027/1/1",
+      "url": "https://news.un.org/feed/view/zh/story/2027/01/1143442",
+      "publishedAt": "2027-01-01T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143441",
       "title": "【世界进行时】2026年12月31日",
       "meta": "联合国新闻 · 2026/12/31",
@@ -192,29 +213,8 @@
       "meta": "联合国新闻 · 2026/12/24",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143411",
       "publishedAt": "2026-12-24T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143410",
-      "title": "人权高专呼吁美国停止驱逐索马里难民计划",
-      "meta": "联合国新闻 · 2026/12/24",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143410",
-      "publishedAt": "2026-12-24T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143409",
-      "title": "世卫组织审议新疆三例中东呼吸综合征病例",
-      "meta": "联合国新闻 · 2026/12/24",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143409",
-      "publishedAt": "2026-12-24T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143408",
-      "title": "世卫组织盘点2026年全球卫生领域12项积极进展",
-      "meta": "联合国新闻 · 2026/12/23",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143408",
-      "publishedAt": "2026-12-23T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2027-01-02T06:32:52.843Z",
+  "updatedAt": "2027-01-02T15:23:30.494Z",
   "provider": "OneBench 公共资讯快照"
 }
